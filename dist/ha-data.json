@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "checkedAt": "2026-11-28T01:56:38.847Z",
+  "date": "2026-11-29",
+  "checkedAt": "2026-11-29T02:01:50.374Z",
   "resultsThrough": "2026-11-27",
   "sourceUpdatedAt": null,
   "sources": {
@@ -179,7 +179,19 @@
       ]
     }
   },
-  "fixtures": [],
+  "fixtures": [
+    {
+      "date": "2026-11-29",
+      "time": "16:30",
+      "home": "VIM",
+      "away": "MORA",
+      "venue": "VBO Arena",
+      "broadcastTime": "16:25",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/1c2048430a4c8f997d62/vimmerby-hc-mora-ik"
+    }
+  ],
   "results": [
     {
       "id": "1110315",
