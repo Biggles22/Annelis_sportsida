@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-29",
-  "checkedAt": "2026-11-29T02:01:50.374Z",
-  "resultsThrough": "2026-11-27",
+  "date": "2026-11-30",
+  "checkedAt": "2026-11-30T02:03:02.735Z",
+  "resultsThrough": "2026-11-29",
   "sourceUpdatedAt": null,
   "sources": {
     "schedule": "https://stats.swehockey.se/ScheduleAndResults/Schedule/20962",
@@ -87,7 +87,7 @@
       "city": "Mora",
       "arena": "Wibe Arena",
       "pos": 9,
-      "gp": 23,
+      "gp": 24,
       "points": 33,
       "cityCoordinates": [
         61,
@@ -147,8 +147,8 @@
       "city": "Vimmerby",
       "arena": "VBO Arena",
       "pos": 13,
-      "gp": 23,
-      "points": 20,
+      "gp": 24,
+      "points": 23,
       "cityCoordinates": [
         57.67,
         15.86
@@ -179,19 +179,7 @@
       ]
     }
   },
-  "fixtures": [
-    {
-      "date": "2026-11-29",
-      "time": "16:30",
-      "home": "VIM",
-      "away": "MORA",
-      "venue": "VBO Arena",
-      "broadcastTime": "16:25",
-      "channel": "TV4 Play",
-      "service": "TV4 Play Sport Total",
-      "broadcastUrl": "https://www.tv4play.se/program/1c2048430a4c8f997d62/vimmerby-hc-mora-ik"
-    }
-  ],
+  "fixtures": [],
   "results": [
     {
       "id": "1110315",
@@ -2007,6 +1995,17 @@
       "as": 3,
       "venue": "Nobelhallen",
       "sourceUrl": "https://stats.swehockey.se/Game/Events/1110482"
+    },
+    {
+      "id": "1110483",
+      "date": "2026-11-29",
+      "time": "16:30",
+      "home": "VIM",
+      "away": "MORA",
+      "hs": 6,
+      "as": 4,
+      "venue": "VBO Arena",
+      "sourceUrl": "https://stats.swehockey.se/Game/Events/1110483"
     }
   ]
 }
