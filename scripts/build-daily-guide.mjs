@@ -1,3 +1,4 @@
+import {disneyNhlEvents,mergeDisneyEvents} from './add-disney-nhl.mjs';
 import { writeFile } from 'node:fs/promises';
 
 const zone = 'Europe/Stockholm';
@@ -397,7 +398,8 @@ if (targetDate === '2026-11-05') {
  for(const [competition,source,early,late] of competitions)for(const [time,titles] of [['18:45',early],['21:00',late]])for(const title of titles)disneyEvents.push({date:targetDate,sport:'Fotboll',time,title,meta:competition+' · Matchstart '+time+' · Separat sändningsstart ej verifierad',timeKind:'match',channel:'Disney+',service:'Disney+',url:'https://www.disneyplus.com/sv-se',sourceUrl:source,broadcastUrl:'https://www.disneyplus.com/sv-se',facts:[{label:'UEFA: verifierat matchprogram (CET)',url:source},{label:'UEFA: Disney+ är svensk sändningspartner',url:'https://www.uefa.com/uefaeuropaleague/news/028d-1ae6d62165d6-69b17b354deb-1000--where-to-watch-the-europa-league-final-tv-broadcast-partne/'}]});
 }
 if(targetDate==='2026-11-08')for(const [time,title] of [['14:00','Elche – Real Betis'],['16:15','Real Sociedad – Rayo Vallecano'],['18:30','Celta – Levante'],['18:30','Villarreal – Getafe'],['21:00','Atlético de Madrid – FC Barcelona']])disneyEvents.push({date:targetDate,sport:'Fotboll',time,title,meta:'LALIGA · Matchstart '+time+' · Separat sändningsstart ej verifierad',timeKind:'match',channel:'Disney+',service:'Disney+',url:'https://www.disneyplus.com/sv-se',sourceUrl:'https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-12',broadcastUrl:'https://www.disneyplus.com/sv-se',facts:[{label:'LALIGA: officiellt matchprogram (CET)',url:'https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-12'},{label:'Telia: LALIGA på Disney+ ingår',url:'https://www.telia.se/tv/sport/storsta-sportpaketet'}]});
-const events = [...viaplayEvents, ...tv4Events, ...svtEvents, ...extraEvents, ...disneyEvents]
+const verifiedDisneyNhl = await disneyNhlEvents(targetDate);
+const events = mergeDisneyEvents([...viaplayEvents, ...tv4Events, ...svtEvents, ...extraEvents, ...disneyEvents],verifiedDisneyNhl)
   .filter((e,i,all)=>all.findIndex(x=>x.title===e.title&&x.time===e.time&&x.channel===e.channel&&x.service===e.service)===i)
   .sort((a, b) => a.sport.localeCompare(b.sport, 'sv') || a.time.localeCompare(b.time) || a.title.localeCompare(b.title, 'sv'));
 

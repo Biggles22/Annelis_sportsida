@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {parseDisneyList,disneyNhlEvents,mergeDisneyEvents} from './add-disney-nhl.mjs';
+const html='<h2>Matcher som visas på Disney+</h2><ul><li>4/12: Toronto Maple Leafs – Florida Panthers</li></ul>';
+assert.throws(()=>parseDisneyList('<html>Empty app</html>'));
+assert.throws(()=>parseDisneyList('<h2>Matcher som visas på Disney+</h2><li>4/12: Unknown – Florida Panthers</li>'));
+const game={startTimeUTC:'2026-12-04T00:00:00Z',homeTeam:{abbrev:'TOR',score:4},awayTeam:{abbrev:'FLA',score:2},venue:{default:'Scotiabank Arena'}};
+const reader=async(u,f)=>f==='json'?{gameWeek:[{games:[game]}]}:html;
+const [e]=await disneyNhlEvents('2026-12-04',reader);
+assert.equal(e.time,'01:00');assert.equal(e.timeKind,'match');assert.equal(e.service,'Disney+');assert.equal(e.url,'nhl.html?a=TOR&b=FLA&date=2026-12-04');
+assert.ok(!JSON.stringify(e).includes('score'));assert.ok(e.meta.includes('sändningsstart ej verifierad'));
+assert.equal((await disneyNhlEvents('2026-12-01',reader)).length,0);
+await assert.rejects(disneyNhlEvents('2026-12-04',async(u,f)=>f==='json'?{gameWeek:[{games:[{...game,startTimeUTC:'2026-12-05T00:00:00Z'}]}]}:html));
+const merged=mergeDisneyEvents([{...e,service:'Viaplay Total'}],[e]);assert.equal(merged.length,1);assert.equal(merged[0].service,'Disney+');
+console.log('PASS: official Disney+ list, Swedish midnight, unknown/mismatched teams and dates, exact detail links, separate broadcast start, no scores and no duplicate Viaplay live claims.');
