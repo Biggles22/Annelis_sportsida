@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T02:07:50.667408+00:00",
+  "checkedAt": "2026-12-03T02:06:14.194217+00:00",
   "nationalitySources": [
     "https://api.nhle.com/stats/rest/en/skater/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011",
     "https://api.nhle.com/stats/rest/en/goalie/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011"
@@ -247,10 +247,8 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [
-        "Kirill Kirsanov"
-      ],
-      "rosterSize": 24,
+      "unverifiedNationality": [],
+      "rosterSize": 23,
       "source": "https://api-web.nhle.com/v1/roster/LAK/current"
     },
     "MIN": {
@@ -281,7 +279,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 25,
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/MIN/current"
     },
     "MTL": {
@@ -294,7 +292,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 26,
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/MTL/current"
     },
     "NJD": {
@@ -313,7 +311,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 23,
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/NJD/current"
     },
     "NSH": {
@@ -437,7 +435,7 @@
     "PHI": {
       "players": [],
       "unverifiedNationality": [],
-      "rosterSize": 24,
+      "rosterSize": 23,
       "source": "https://api-web.nhle.com/v1/roster/PHI/current"
     },
     "PIT": {
@@ -462,7 +460,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 26,
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/PIT/current"
     },
     "SEA": {
@@ -502,12 +500,6 @@
     "STL": {
       "players": [
         {
-          "id": 8480157,
-          "name": "Calle Rosen",
-          "position": "D",
-          "nationality": "SWE"
-        },
-        {
           "id": 8481013,
           "name": "Jonatan Berggren",
           "position": "R",
@@ -527,7 +519,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 26,
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/STL/current"
     },
     "TBL": {
@@ -552,7 +544,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 25,
+      "rosterSize": 27,
       "source": "https://api-web.nhle.com/v1/roster/TBL/current"
     },
     "TOR": {
@@ -695,7 +687,9 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [],
+      "unverifiedNationality": [
+        "Ryan Chesley"
+      ],
       "rosterSize": 26,
       "source": "https://api-web.nhle.com/v1/roster/WSH/current"
     }
