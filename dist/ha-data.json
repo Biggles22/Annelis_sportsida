@@ -256,6 +256,20 @@
       "channel": "TV4 Play",
       "service": "TV4 Play Sport Total",
       "broadcastUrl": "https://www.tv4play.se/program/f005aa336f4a023160e2/vasteras-ik-vimmerby-hc"
+    },
+    {
+      "date": "2026-12-05",
+      "home": "VIM",
+      "away": "SSK",
+      "time": "18:00",
+      "venue": "VBO Arena"
+    },
+    {
+      "date": "2026-12-05",
+      "home": "MORA",
+      "away": "LIF",
+      "time": "20:30",
+      "venue": "Wibe Arena"
     }
   ],
   "results": [
