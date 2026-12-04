@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T02:06:14.194217+00:00",
+  "checkedAt": "2026-12-04T02:06:39.771203+00:00",
   "nationalitySources": [
     "https://api.nhle.com/stats/rest/en/skater/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011",
     "https://api.nhle.com/stats/rest/en/goalie/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011"
@@ -34,7 +34,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 24,
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/BOS/current"
     },
     "BUF": {
@@ -379,6 +379,12 @@
     "NYR": {
       "players": [
         {
+          "id": 8477320,
+          "name": "Anton Blidh",
+          "position": "L",
+          "nationality": "SWE"
+        },
+        {
           "id": 8477969,
           "name": "Marcus Pettersson",
           "position": "D",
@@ -392,7 +398,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 28,
+      "rosterSize": 29,
       "source": "https://api-web.nhle.com/v1/roster/NYR/current"
     },
     "OTT": {
@@ -435,7 +441,7 @@
     "PHI": {
       "players": [],
       "unverifiedNationality": [],
-      "rosterSize": 23,
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/PHI/current"
     },
     "PIT": {
@@ -544,7 +550,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 27,
+      "rosterSize": 26,
       "source": "https://api-web.nhle.com/v1/roster/TBL/current"
     },
     "TOR": {
@@ -576,7 +582,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 28,
+      "rosterSize": 27,
       "source": "https://api-web.nhle.com/v1/roster/UTA/current"
     },
     "VAN": {
@@ -625,6 +631,12 @@
     "VGK": {
       "players": [
         {
+          "id": 8482125,
+          "name": "Alexander Holtz",
+          "position": "R",
+          "nationality": "SWE"
+        },
+        {
           "id": 8478397,
           "name": "Rasmus Andersson",
           "position": "D",
@@ -644,7 +656,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 22,
+      "rosterSize": 23,
       "source": "https://api-web.nhle.com/v1/roster/VGK/current"
     },
     "WPG": {
