@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T02:05:04.227114+00:00",
+  "checkedAt": "2026-12-05T09:43:38.742868+00:00",
   "nationalitySources": [
     "https://api.nhle.com/stats/rest/en/skater/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011",
     "https://api.nhle.com/stats/rest/en/goalie/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011"
@@ -484,10 +484,8 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [
-        "Jake O'Brien"
-      ],
-      "rosterSize": 28,
+      "unverifiedNationality": [],
+      "rosterSize": 27,
       "source": "https://api-web.nhle.com/v1/roster/SEA/current"
     },
     "SJS": {

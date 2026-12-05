@@ -1,0 +1,31 @@
+import fs from 'node:fs';
+import vm from 'node:vm';
+const c={};vm.runInNewContext(fs.readFileSync('dist/guide-data.js','utf8'),c);const guide=c.sportGuide;
+const source='https://www.svt.se/sport/artikel/sport-pa-tv-sa-sander-svt-sport';
+const response=await fetch(source,{signal:AbortSignal.timeout(45000)});if(!response.ok)throw Error('SVT HTTP '+response.status);
+const html=await response.text();
+const label=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm',weekday:'long',day:'numeric',month:'long'}).format(new Date(guide.date+'T12:00Z')).toLocaleUpperCase('sv-SE');
+const sections=[...html.matchAll(/<h2[^>]*>([^<]+)<\/h2>([\s\S]*?)(?=<h2|$)/g)];
+const section=sections.find(m=>m[1].trim()===label)?.[2];if(!section)throw Error('SVT saknar datum '+label);
+const text=section.replace(/<br\s*\/?\s*>|<\/p>/g,'\n').replace(/<[^>]+>/g,'').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&');
+const lines=text.slice(text.indexOf('Livesändningar')+'Livesändningar'.length).split('\n').map(s=>s.trim()).filter(Boolean);
+let sport;const events=[];
+for(const line of lines){
+ if(/^[A-Za-zÅÄÖåäö ]+:$/.test(line)){sport=line.slice(0,-1);continue;}
+ const match=/^(\d{1,2})\.(\d{2})\s*[-–]\s*(\d{1,2})\.(\d{2}),\s*([^,]+),\s*(.+?)\.?$/.exec(line);if(!match)continue;
+ if(!sport)throw Error('SVT sport saknas');
+ if(['Bordtennis','Curling'].includes(sport))throw Error('Tävlingsspecifik komplettering krävs för '+sport);
+ const time=match[1].padStart(2,'0')+':'+match[2],end=match[3].padStart(2,'0')+':'+match[4];
+ const title=(sport==='Vintersport'?'':sport+' – ')+match[6];
+ // Convert Stockholm wall time, including summer/winter offsets.
+ let instant=Date.parse(guide.date+'T'+time+':00Z');
+ for(let i=0;i<2;i++){const parts=Object.fromEntries(new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).formatToParts(new Date(instant)).filter(p=>p.type!=='literal').map(p=>[p.type,+p.value]));instant-=Date.UTC(parts.year,parts.month-1,parts.day,parts.hour,parts.minute,parts.second)-Date.parse(guide.date+'T'+time+':00Z');}
+ events.push({date:guide.date,sport:['Fotboll','Ishockey','Handboll','Ridsport','Längdskidor'].includes(sport)?sport:'Övrigt',time,title,meta:'Sändning till '+end+' · Separat match-/tävlingsstart ej verifierad',channel:match[5].replaceAll('/',' / '),service:'SVT / SVT Play',url:source,sourceUrl:source,broadcastUrl:source,startTimeUTC:new Date(instant).toISOString(),facts:[{label:'SVT:s officiella sändningsprogram',url:source}]});
+}
+if(!events.length)throw Error('Inga SVT-sändningar kunde tolkas för '+guide.date);
+guide.events=guide.events.filter(e=>e.sourceUrl!==source);
+for(const e of guide.events){if(e.sourceUrl?.includes('/sport/langd/'))e.sport='Längdskidor';if(e.sourceUrl?.includes('/sport/segling/'))e.sport='Segling';}
+guide.events=guide.events.filter(e=>!/Pay-Per-View|Endast PPV/i.test(e.title+' '+e.meta));
+guide.events.push(...events);guide.events.sort((a,b)=>a.sport.localeCompare(b.sport,'sv')||a.time.localeCompare(b.time));
+fs.writeFileSync('dist/guide-data.js','globalThis.sportGuide='+JSON.stringify(guide)+';\n');
+console.log(JSON.stringify({date:guide.date,svt:events.length,total:guide.events.length}));

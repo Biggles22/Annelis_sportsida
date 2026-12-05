@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "checkedAt": "2026-12-05T02:02:52.953Z",
+  "checkedAt": "2026-12-05T09:44:59.228Z",
   "resultsThrough": "2026-12-04",
   "sourceUpdatedAt": null,
   "sources": {
@@ -201,6 +201,61 @@
       "channel": "TV4 Play",
       "service": "TV4 Play Sport Total",
       "broadcastUrl": "https://www.tv4play.se/program/1286578f1c4c33efa5b5/mora-ik-leksands-if"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "14:00",
+      "home": "AIK",
+      "away": "AIS",
+      "venue": "Hovet, Johanneshov",
+      "broadcastTime": "13:55",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/f61213738ad3962faf5e/aik-almtuna-is"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "14:00",
+      "home": "IKO",
+      "away": "MODO",
+      "venue": "Be-Ge Hockey Center",
+      "broadcastTime": "13:55",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/e0c77f995fd147a06b30/ik-oskarshamn-modo"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "14:00",
+      "home": "KAL",
+      "away": "OIK",
+      "venue": "Hatstore Arena",
+      "broadcastTime": "13:55",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/44f9cbc78440a88447c7/kalmar-hc-ostersunds-ik"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "16:30",
+      "home": "NYB",
+      "away": "BIK",
+      "venue": "Liljas Arena",
+      "broadcastTime": "16:25",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/08c56af36ed1fee91d6d/nybro-vikings-if-bik-karlskoga"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "17:00",
+      "home": "VRH",
+      "away": "VIK",
+      "venue": "Visby Ishall",
+      "broadcastTime": "16:55",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/c2eee7fdb2912efc8a42/visby-roma-vasteras-ik"
     }
   ],
   "results": [

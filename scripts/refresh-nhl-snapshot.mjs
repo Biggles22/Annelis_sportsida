@@ -2,15 +2,18 @@ import { readFile, writeFile } from 'node:fs/promises';
 import vm from 'node:vm';
 
 const api = 'https://api-web.nhle.com/v1';
+const json=async url=>{const r=await fetch(url,{signal:AbortSignal.timeout(60000)});if(!r.ok)throw Error('NHL HTTP '+r.status+' '+url);const p=await r.json();return p;};
 const snapshotUrl = new URL('../dist/nhl-data.json', import.meta.url);
 const current = JSON.parse(await readFile(snapshotUrl, 'utf8'));
 const guideContext = { globalThis: {} };
 vm.runInNewContext(await readFile(new URL('../dist/guide-data.js', import.meta.url), 'utf8'), guideContext);
 const guide = guideContext.globalThis.sportGuide;
-const pairs = guide.events
+const guides=[guide];
+if(process.argv[2]){const c={};vm.runInNewContext(await readFile(new URL('../dist/'+process.argv[2],import.meta.url),'utf8'),c);guides.push(c.sportGuidePreview||c.sportGuide);}
+const pairs = guides.flatMap(day=>day.events
   .filter(event => event.league === 'NHL' && event.home && event.away)
-  .map(event => [event.home, event.away]);
-const teams = [...new Set(pairs.flat())];
+  .map(event => [event.home, event.away, day.date]));
+const teams = [...new Set(pairs.flatMap(([home,away])=>[home,away]))];
 const seasons = [20262027, 20252026];
 
 const compactGame = game => ({
@@ -32,12 +35,13 @@ const compactGame = game => ({
 });
 
 const [standingsResponse, ...scheduleResponses] = await Promise.all([
-  fetch(`${api}/standings/now`).then(response => response.json()),
+  json(`${api}/standings/now`),
   ...teams.flatMap(team => seasons.map(season =>
-    fetch(`${api}/club-schedule-season/${team}/${season}`).then(response => response.json())
+    json(`${api}/club-schedule-season/${team}/${season}`)
   ))
 ]);
 
+if(standingsResponse.standings?.length!==32||scheduleResponses.some(r=>!r.games?.length))throw Error('Incomplete NHL response');
 const schedules = {};
 teams.forEach((team, teamIndex) => {
   schedules[team] = seasons.flatMap((_, seasonIndex) =>
@@ -71,9 +75,9 @@ const meetings = Object.fromEntries(pairs.map(([a, b]) => [
     .map(compactGame)
 ]));
 
-const fixtures = pairs.map(([home, away]) => schedules[home]
+const fixtures = pairs.map(([home, away, date]) => schedules[home]
   .find(game => game.homeTeam?.abbrev === home && game.awayTeam?.abbrev === away &&
-    new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Stockholm' }).format(new Date(game.startTimeUTC)) === guide.date))
+    new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Stockholm' }).format(new Date(game.startTimeUTC)) === date))
   .filter(Boolean)
   .map(game => ({
     id: game.id, gameDate: game.gameDate, startTimeUTC: game.startTimeUTC,
