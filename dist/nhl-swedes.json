@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T02:06:39.771203+00:00",
+  "checkedAt": "2026-12-05T02:05:04.227114+00:00",
   "nationalitySources": [
     "https://api.nhle.com/stats/rest/en/skater/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011",
     "https://api.nhle.com/stats/rest/en/goalie/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011"
@@ -34,7 +34,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 25,
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/BOS/current"
     },
     "BUF": {
@@ -78,6 +78,12 @@
     "CGY": {
       "players": [
         {
+          "id": 8479423,
+          "name": "Alex Nylander",
+          "position": "L",
+          "nationality": "SWE"
+        },
+        {
           "id": 8474150,
           "name": "Mikael Backlund",
           "position": "C",
@@ -85,7 +91,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 24,
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/CGY/current"
     },
     "CHI": {
@@ -173,7 +179,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 24,
+      "rosterSize": 23,
       "source": "https://api-web.nhle.com/v1/roster/DET/current"
     },
     "EDM": {
@@ -198,7 +204,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 28,
+      "rosterSize": 27,
       "source": "https://api-web.nhle.com/v1/roster/EDM/current"
     },
     "FLA": {
@@ -466,7 +472,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 25,
+      "rosterSize": 26,
       "source": "https://api-web.nhle.com/v1/roster/PIT/current"
     },
     "SEA": {
@@ -500,7 +506,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 25,
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/SJS/current"
     },
     "STL": {

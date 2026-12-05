@@ -75,7 +75,12 @@ const fixtures = pairs.map(([home, away]) => schedules[home]
   .find(game => game.homeTeam?.abbrev === home && game.awayTeam?.abbrev === away &&
     new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Stockholm' }).format(new Date(game.startTimeUTC)) === guide.date))
   .filter(Boolean)
-  .map(compactGame);
+  .map(game => ({
+    id: game.id, gameDate: game.gameDate, startTimeUTC: game.startTimeUTC,
+    venue: game.venue?.default || '',
+    awayTeam: { abbrev: game.awayTeam.abbrev, placeName: game.awayTeam.placeName?.default || game.awayTeam.abbrev },
+    homeTeam: { abbrev: game.homeTeam.abbrev, placeName: game.homeTeam.placeName?.default || game.homeTeam.abbrev }
+  }));
 
 // Historical standings avoid revealing the outcome through changed points or record.
 const pregameStandings = {};

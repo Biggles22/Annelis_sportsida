@@ -23,13 +23,19 @@ function ui({path='dagens-sport.html',when='2026-12-04T16:00:00Z',search='',chan
  return {html:root.innerHTML,count:count.textContent,picker};
 }
 for(const path of ['index.html','dagens-sport.html']){
- const fri=ui({path});
+ const fri=ui({path,when:'2026-12-04T16:00:00Z'});
  const sat=ui({path,search:'?dag=2026-12-05'});
  assert.ok(!fri.html.includes('Nas'+'hville Predators – Columbus Blue Jackets'));
  assert.ok(sat.html.includes('Nashville Predators – Columbus Blue Jackets'));
  assert.ok(sat.html.includes('Sverige – Skottland')&&sat.html.includes('15:30'));
- assert.ok(fri.picker.innerHTML.includes('I morgon')&&!fri.picker.hidden);
- assert.ok(sat.picker.innerHTML.includes('2026-12-05')&&sat.picker.innerHTML.includes('aria-current="date">I morgon'));
+ if(readData().date==='2026-12-04'){
+  assert.ok(fri.picker.innerHTML.includes('I morgon')&&!fri.picker.hidden);
+  assert.ok(sat.picker.innerHTML.includes('2026-12-05')&&sat.picker.innerHTML.includes('aria-current="date">I morgon'));
+ }else{
+  const current=ui({path,when:'2026-12-05T10:00:00Z'});
+  assert.equal(Number.parseInt(current.count,10),readData().events.length,'Current primary guide must override the older same-date preview');
+  assert.ok(current.html.includes('Nashville Predators – Columbus Blue Jackets'));
+ }
  const rollover=ui({path,when:'2026-12-04T23:10:00Z'});
  assert.ok(rollover.html.includes('Nashville Predators – Columbus Blue Jackets'));
 }
@@ -37,4 +43,4 @@ const disney=ui({search:'?dag=2026-12-05',channels:['Disney+']});
 assert.equal(disney.count,4);
 const wanted=next.events.filter(e=>e.service==='Disney+'&&e.league==='NHL').map(e=>e.time);
 assert.deepEqual([...disney.html.matchAll(/class="time">(\d\d:\d\d)/g)].map(x=>x[1]),[...wanted].sort());
-console.log('PASS: Friday preserved, Saturday visible in both views, Stockholm midnight fallback, Disney filter, chronological display and score-free NHL fixtures.');
+console.log('PASS: primary current guide takes precedence, both day views, Stockholm midnight rollover, Disney filter, chronological display and score-free NHL fixtures.');
