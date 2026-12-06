@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T09:43:38.742868+00:00",
+  "checkedAt": "2026-12-06T02:06:36.222534+00:00",
   "nationalitySources": [
     "https://api.nhle.com/stats/rest/en/skater/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011",
     "https://api.nhle.com/stats/rest/en/goalie/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011"
@@ -34,7 +34,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 24,
+      "rosterSize": 23,
       "source": "https://api-web.nhle.com/v1/roster/BOS/current"
     },
     "BUF": {
@@ -53,7 +53,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 26,
+      "rosterSize": 27,
       "source": "https://api-web.nhle.com/v1/roster/BUF/current"
     },
     "CAR": {
@@ -116,8 +116,10 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [],
-      "rosterSize": 25,
+      "unverifiedNationality": [
+        "Ilya Nabokov"
+      ],
+      "rosterSize": 26,
       "source": "https://api-web.nhle.com/v1/roster/COL/current"
     },
     "DAL": {
@@ -179,7 +181,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 23,
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/DET/current"
     },
     "EDM": {
@@ -203,8 +205,10 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [],
-      "rosterSize": 27,
+      "unverifiedNationality": [
+        "Viljami Marjala"
+      ],
+      "rosterSize": 28,
       "source": "https://api-web.nhle.com/v1/roster/EDM/current"
     },
     "FLA": {
@@ -404,7 +408,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 29,
+      "rosterSize": 30,
       "source": "https://api-web.nhle.com/v1/roster/NYR/current"
     },
     "OTT": {
@@ -447,7 +451,7 @@
     "PHI": {
       "players": [],
       "unverifiedNationality": [],
-      "rosterSize": 24,
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/PHI/current"
     },
     "PIT": {
@@ -554,7 +558,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 26,
+      "rosterSize": 28,
       "source": "https://api-web.nhle.com/v1/roster/TBL/current"
     },
     "TOR": {

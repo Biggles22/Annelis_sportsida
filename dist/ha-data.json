@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-05",
-  "checkedAt": "2026-12-05T09:44:59.228Z",
-  "resultsThrough": "2026-12-04",
+  "date": "2026-12-06",
+  "checkedAt": "2026-12-06T02:03:21.801Z",
+  "resultsThrough": "2026-12-05",
   "sourceUpdatedAt": null,
   "sources": {
     "schedule": "https://stats.swehockey.se/ScheduleAndResults/Schedule/20962",
@@ -14,7 +14,7 @@
       "name": "AIK",
       "city": "Stockholm",
       "arena": "Hovet, Johanneshov",
-      "pos": 2,
+      "pos": 3,
       "gp": 25,
       "points": 52,
       "cityCoordinates": [
@@ -27,8 +27,8 @@
       "city": "Leksand",
       "arena": "Tegera Arena",
       "pos": 4,
-      "gp": 24,
-      "points": 47,
+      "gp": 25,
+      "points": 48,
       "cityCoordinates": [
         60.73,
         15
@@ -50,9 +50,9 @@
       "name": "Södertälje SK",
       "city": "Södertälje",
       "arena": "Scaniarinken",
-      "pos": 3,
-      "gp": 26,
-      "points": 51,
+      "pos": 1,
+      "gp": 27,
+      "points": 54,
       "cityCoordinates": [
         59.2,
         17.63
@@ -62,7 +62,7 @@
       "name": "Kalmar HC",
       "city": "Kalmar",
       "arena": "Hatstore Arena",
-      "pos": 1,
+      "pos": 2,
       "gp": 26,
       "points": 53,
       "cityCoordinates": [
@@ -87,8 +87,8 @@
       "city": "Mora",
       "arena": "Wibe Arena",
       "pos": 9,
-      "gp": 25,
-      "points": 33,
+      "gp": 26,
+      "points": 35,
       "cityCoordinates": [
         61,
         14.54
@@ -147,7 +147,7 @@
       "city": "Vimmerby",
       "arena": "VBO Arena",
       "pos": 13,
-      "gp": 25,
+      "gp": 26,
       "points": 26,
       "cityCoordinates": [
         57.67,
@@ -180,28 +180,6 @@
     }
   },
   "fixtures": [
-    {
-      "date": "2026-12-05",
-      "time": "18:00",
-      "home": "VIM",
-      "away": "SSK",
-      "venue": "VBO Arena",
-      "broadcastTime": "17:55",
-      "channel": "TV4 Play",
-      "service": "TV4 Play Sport Total",
-      "broadcastUrl": "https://www.tv4play.se/program/f287b9a322576984fe63/vimmerby-hc-sodertalje-sk"
-    },
-    {
-      "date": "2026-12-05",
-      "time": "20:30",
-      "home": "MORA",
-      "away": "LIF",
-      "venue": "Wibe Arena",
-      "broadcastTime": "20:15",
-      "channel": "TV4 Play",
-      "service": "TV4 Play Sport Total",
-      "broadcastUrl": "https://www.tv4play.se/program/1286578f1c4c33efa5b5/mora-ik-leksands-if"
-    },
     {
       "date": "2026-12-06",
       "time": "14:00",
@@ -2227,6 +2205,28 @@
       "as": 4,
       "venue": "Visby Ishall",
       "sourceUrl": "https://stats.swehockey.se/Game/Events/1110496"
+    },
+    {
+      "id": "1110497",
+      "date": "2026-12-05",
+      "time": "18:00",
+      "home": "VIM",
+      "away": "SSK",
+      "hs": 1,
+      "as": 4,
+      "venue": "VBO Arena",
+      "sourceUrl": "https://stats.swehockey.se/Game/Events/1110497"
+    },
+    {
+      "id": "1110498",
+      "date": "2026-12-05",
+      "time": "20:30",
+      "home": "MORA",
+      "away": "LIF",
+      "hs": 3,
+      "as": 2,
+      "venue": "Wibe Arena",
+      "sourceUrl": "https://stats.swehockey.se/Game/Events/1110498"
     }
   ]
 }

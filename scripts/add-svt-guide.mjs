@@ -25,7 +25,7 @@ for(const line of lines){
 if(!events.length)throw Error('Inga SVT-sändningar kunde tolkas för '+guide.date);
 guide.events=guide.events.filter(e=>e.sourceUrl!==source);
 for(const e of guide.events){if(e.sourceUrl?.includes('/sport/langd/'))e.sport='Längdskidor';if(e.sourceUrl?.includes('/sport/segling/'))e.sport='Segling';}
-guide.events=guide.events.filter(e=>!/Pay-Per-View|Endast PPV/i.test(e.title+' '+e.meta));
+guide.events=guide.events.filter(e=>!/Pay-Per-View|Endast PPV/i.test(e.title+' '+e.meta+' '+e.sourceUrl));
 guide.events.push(...events);guide.events.sort((a,b)=>a.sport.localeCompare(b.sport,'sv')||a.time.localeCompare(b.time));
 fs.writeFileSync('dist/guide-data.js','globalThis.sportGuide='+JSON.stringify(guide)+';\n');
 console.log(JSON.stringify({date:guide.date,svt:events.length,total:guide.events.length}));

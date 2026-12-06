@@ -13,7 +13,7 @@ for(const day of [current,next]){
  assert.ok(day.events.length>0);
  for(const e of day.events){
   for(const key of ['date','time','sport','title','channel','service','sourceUrl','broadcastUrl'])assert.ok(e[key],key);
-  assert.equal(e.date,day.date);assert.match(e.time,/^(?:[01]\d|2[0-3]):[0-5]\d$/);
+  assert.ok(!/pay-per-view/i.test(e.sourceUrl),'Separate PPV is outside subscription');assert.equal(e.date,day.date);assert.match(e.time,/^(?:[01]\d|2[0-3]):[0-5]\d$/);
   if(!e.url.startsWith('http'))assert.ok(fs.existsSync('dist/'+e.url.split('?')[0]));
  }
  for(const e of day.events.filter(e=>e.league==='NHL')){
