@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "checkedAt": "2026-12-07T02:02:39.499Z",
+  "date": "2026-12-08",
+  "checkedAt": "2026-12-08T02:04:23.791Z",
   "resultsThrough": "2026-12-06",
   "sourceUpdatedAt": null,
   "sources": {
@@ -190,6 +190,50 @@
       "channel": "TV4 Play",
       "service": "TV4 Play Sport Total",
       "broadcastUrl": "https://www.tv4play.se/program/dbca6aed4f2b8f8376cb/visby-roma-ostersunds-ik"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "19:00",
+      "home": "SSK",
+      "away": "KAL",
+      "venue": "Scaniarinken",
+      "broadcastTime": "18:45",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/acd83ac4e1f76969044e/sodertalje-sk-kalmar-hc"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "19:00",
+      "home": "AIS",
+      "away": "IKO",
+      "venue": "Gränby Ishallar A-hall",
+      "broadcastTime": "18:55",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/033792b0e402afdcc9d7/almtuna-is-ik-oskarshamn"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "19:00",
+      "home": "MORA",
+      "away": "AIK",
+      "venue": "Wibe Arena",
+      "broadcastTime": "18:55",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/1abf5f9fa2fd59b2786e/mora-ik-aik"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "19:00",
+      "home": "VIK",
+      "away": "BIK",
+      "venue": "ABB Arena Nord",
+      "broadcastTime": "18:55",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/c6da3d0e9131e9882c23/vasteras-ik-bik-karlskoga"
     }
   ],
   "results": [

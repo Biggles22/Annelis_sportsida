@@ -8,6 +8,7 @@ const label=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm',weekday
 const sections=[...html.matchAll(/<h2[^>]*>([^<]+)<\/h2>([\s\S]*?)(?=<h2|$)/g)];
 const section=sections.find(m=>m[1].trim()===label)?.[2];if(!section)throw Error('SVT saknar datum '+label);
 const text=section.replace(/<br\s*\/?\s*>|<\/p>/g,'\n').replace(/<[^>]+>/g,'').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&');
+if(!text.includes('Livesändningar'))throw Error('SVT saknar igenkännbar livesändningssektion');
 const lines=text.slice(text.indexOf('Livesändningar')+'Livesändningar'.length).split('\n').map(s=>s.trim()).filter(Boolean);
 let sport;const events=[];
 for(const line of lines){
@@ -22,7 +23,8 @@ for(const line of lines){
  for(let i=0;i<2;i++){const parts=Object.fromEntries(new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).formatToParts(new Date(instant)).filter(p=>p.type!=='literal').map(p=>[p.type,+p.value]));instant-=Date.UTC(parts.year,parts.month-1,parts.day,parts.hour,parts.minute,parts.second)-Date.parse(guide.date+'T'+time+':00Z');}
  events.push({date:guide.date,sport:['Fotboll','Ishockey','Handboll','Ridsport','Längdskidor'].includes(sport)?sport:'Övrigt',time,title,meta:'Sändning till '+end+' · Separat match-/tävlingsstart ej verifierad',channel:match[5].replaceAll('/',' / '),service:'SVT / SVT Play',url:source,sourceUrl:source,broadcastUrl:source,startTimeUTC:new Date(instant).toISOString(),facts:[{label:'SVT:s officiella sändningsprogram',url:source}]});
 }
-if(!events.length)throw Error('Inga SVT-sändningar kunde tolkas för '+guide.date);
+if(!events.length&&lines.length)throw Error('SVT-sektionen kunde inte tolkas för '+guide.date);
+guide.svtCheck={date:guide.date,checkedAt:new Date().toISOString(),sourceUrl:source,confirmedBroadcasts:events.length,status:events.length?'verified':'verified-empty'};
 guide.events=guide.events.filter(e=>e.sourceUrl!==source);
 for(const e of guide.events){if(e.sourceUrl?.includes('/sport/langd/'))e.sport='Längdskidor';if(e.sourceUrl?.includes('/sport/segling/'))e.sport='Segling';}
 guide.events=guide.events.filter(e=>!/Pay-Per-View|Endast PPV/i.test(e.title+' '+e.meta+' '+e.sourceUrl));

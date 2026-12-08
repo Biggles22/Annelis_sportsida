@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T02:04:33.795307+00:00",
+  "checkedAt": "2026-12-08T02:08:38.281978+00:00",
   "nationalitySources": [
     "https://api.nhle.com/stats/rest/en/skater/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011",
     "https://api.nhle.com/stats/rest/en/goalie/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011"
@@ -15,7 +15,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 26,
+      "rosterSize": 23,
       "source": "https://api-web.nhle.com/v1/roster/ANA/current"
     },
     "BOS": {
@@ -34,7 +34,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 23,
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/BOS/current"
     },
     "BUF": {
@@ -84,6 +84,12 @@
           "nationality": "SWE"
         },
         {
+          "id": 8477971,
+          "name": "Andreas Englund",
+          "position": "D",
+          "nationality": "SWE"
+        },
+        {
           "id": 8474150,
           "name": "Mikael Backlund",
           "position": "C",
@@ -91,7 +97,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 25,
+      "rosterSize": 26,
       "source": "https://api-web.nhle.com/v1/roster/CGY/current"
     },
     "CHI": {
@@ -104,7 +110,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 26,
+      "rosterSize": 27,
       "source": "https://api-web.nhle.com/v1/roster/CHI/current"
     },
     "COL": {
@@ -116,9 +122,7 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [
-        "Ilya Nabokov"
-      ],
+      "unverifiedNationality": [],
       "rosterSize": 26,
       "source": "https://api-web.nhle.com/v1/roster/COL/current"
     },
@@ -146,12 +150,6 @@
         {
           "id": 8481607,
           "name": "Albert Johansson",
-          "position": "D",
-          "nationality": "SWE"
-        },
-        {
-          "id": 8477971,
-          "name": "Andreas Englund",
           "position": "D",
           "nationality": "SWE"
         },
@@ -187,7 +185,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 25,
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/DET/current"
     },
     "EDM": {
@@ -211,9 +209,7 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [
-        "Viljami Marjala"
-      ],
+      "unverifiedNationality": [],
       "rosterSize": 28,
       "source": "https://api-web.nhle.com/v1/roster/EDM/current"
     },
@@ -327,7 +323,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 24,
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/NJD/current"
     },
     "NSH": {
@@ -514,6 +510,12 @@
     "STL": {
       "players": [
         {
+          "id": 8480157,
+          "name": "Calle Rosen",
+          "position": "D",
+          "nationality": "SWE"
+        },
+        {
           "id": 8481013,
           "name": "Jonatan Berggren",
           "position": "R",
@@ -533,7 +535,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 25,
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/STL/current"
     },
     "TBL": {
@@ -557,8 +559,10 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [],
-      "rosterSize": 27,
+      "unverifiedNationality": [
+        "Tristan Allard"
+      ],
+      "rosterSize": 28,
       "source": "https://api-web.nhle.com/v1/roster/TBL/current"
     },
     "TOR": {
@@ -633,7 +637,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 28,
+      "rosterSize": 29,
       "source": "https://api-web.nhle.com/v1/roster/VAN/current"
     },
     "VGK": {

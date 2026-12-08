@@ -11,6 +11,7 @@ const next=readData(previewFile);assert.equal(next.date,tomorrow);
 const nhl=JSON.parse(load('nhl-data.json'));
 for(const day of [current,next]){
  assert.ok(day.events.length>0);
+ if(day.svtCheck){assert.equal(day.svtCheck.date,day.date);assert.equal(day.events.filter(e=>e.sourceUrl===day.svtCheck.sourceUrl).length,day.svtCheck.confirmedBroadcasts);if(!day.svtCheck.confirmedBroadcasts)assert.equal(day.svtCheck.status,'verified-empty');}
  for(const e of day.events){
   for(const key of ['date','time','sport','title','channel','service','sourceUrl','broadcastUrl'])assert.ok(e[key],key);
   assert.ok(!/pay-per-view/i.test(e.sourceUrl),'Separate PPV is outside subscription');assert.equal(e.date,day.date);assert.match(e.time,/^(?:[01]\d|2[0-3]):[0-5]\d$/);
