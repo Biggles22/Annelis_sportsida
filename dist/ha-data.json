@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-08",
-  "checkedAt": "2026-12-08T02:04:23.791Z",
-  "resultsThrough": "2026-12-06",
+  "date": "2026-12-09",
+  "checkedAt": "2026-12-09T02:07:25.444Z",
+  "resultsThrough": "2026-12-08",
   "sourceUpdatedAt": null,
   "sources": {
     "schedule": "https://stats.swehockey.se/ScheduleAndResults/Schedule/20962",
@@ -111,8 +111,8 @@
       "city": "Östersund",
       "arena": "Östersund Arena Hall A",
       "pos": 8,
-      "gp": 27,
-      "points": 36,
+      "gp": 28,
+      "points": 39,
       "cityCoordinates": [
         63.18,
         14.64
@@ -171,7 +171,7 @@
       "city": "Visby",
       "arena": "Visby Ishall",
       "pos": 14,
-      "gp": 27,
+      "gp": 28,
       "points": 22,
       "cityCoordinates": [
         57.64,
@@ -180,17 +180,6 @@
     }
   },
   "fixtures": [
-    {
-      "date": "2026-12-08",
-      "time": "19:00",
-      "home": "VRH",
-      "away": "OIK",
-      "venue": "Visby Ishall",
-      "broadcastTime": "18:55",
-      "channel": "TV4 Play",
-      "service": "TV4 Play Sport Total",
-      "broadcastUrl": "https://www.tv4play.se/program/dbca6aed4f2b8f8376cb/visby-roma-ostersunds-ik"
-    },
     {
       "date": "2026-12-09",
       "time": "19:00",
@@ -2282,6 +2271,17 @@
       "as": 2,
       "venue": "Visby Ishall",
       "sourceUrl": "https://stats.swehockey.se/Game/Events/1110503"
+    },
+    {
+      "id": "1110510",
+      "date": "2026-12-08",
+      "time": "19:00",
+      "home": "VRH",
+      "away": "OIK",
+      "hs": 4,
+      "as": 7,
+      "venue": "Visby Ishall",
+      "sourceUrl": "https://stats.swehockey.se/Game/Events/1110510"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T02:08:38.281978+00:00",
+  "checkedAt": "2026-12-09T02:10:18.058206+00:00",
   "nationalitySources": [
     "https://api.nhle.com/stats/rest/en/skater/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011",
     "https://api.nhle.com/stats/rest/en/goalie/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011"
@@ -229,7 +229,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 24,
+      "rosterSize": 23,
       "source": "https://api-web.nhle.com/v1/roster/FLA/current"
     },
     "LAK": {
@@ -291,7 +291,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 24,
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/MIN/current"
     },
     "MTL": {
@@ -385,26 +385,28 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 26,
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/NYI/current"
     },
     "NYR": {
       "players": [
         {
+          "id": 8477320,
+          "name": "Anton Blidh",
+          "position": "L",
+          "nationality": "SWE"
+        },
+        {
           "id": 8477969,
           "name": "Marcus Pettersson",
           "position": "D",
           "nationality": "SWE"
-        },
-        {
-          "id": 8476459,
-          "name": "Mika Zibanejad",
-          "position": "C",
-          "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [],
-      "rosterSize": 30,
+      "unverifiedNationality": [
+        "Carey Terrance"
+      ],
+      "rosterSize": 31,
       "source": "https://api-web.nhle.com/v1/roster/NYR/current"
     },
     "OTT": {
@@ -441,7 +443,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 23,
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/OTT/current"
     },
     "PHI": {
@@ -485,7 +487,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 27,
+      "rosterSize": 26,
       "source": "https://api-web.nhle.com/v1/roster/SEA/current"
     },
     "SJS": {
@@ -559,10 +561,8 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [
-        "Tristan Allard"
-      ],
-      "rosterSize": 28,
+      "unverifiedNationality": [],
+      "rosterSize": 27,
       "source": "https://api-web.nhle.com/v1/roster/TBL/current"
     },
     "TOR": {
@@ -580,8 +580,10 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [],
-      "rosterSize": 26,
+      "unverifiedNationality": [
+        "Noah Chadwick"
+      ],
+      "rosterSize": 28,
       "source": "https://api-web.nhle.com/v1/roster/TOR/current"
     },
     "UTA": {

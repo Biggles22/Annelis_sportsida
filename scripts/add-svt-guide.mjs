@@ -8,21 +8,23 @@ const label=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm',weekday
 const sections=[...html.matchAll(/<h2[^>]*>([^<]+)<\/h2>([\s\S]*?)(?=<h2|$)/g)];
 const section=sections.find(m=>m[1].trim()===label)?.[2];if(!section)throw Error('SVT saknar datum '+label);
 const text=section.replace(/<br\s*\/?\s*>|<\/p>/g,'\n').replace(/<[^>]+>/g,'').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&');
-if(!text.includes('Livesändningar'))throw Error('SVT saknar igenkännbar livesändningssektion');
-const lines=text.slice(text.indexOf('Livesändningar')+'Livesändningar'.length).split('\n').map(s=>s.trim()).filter(Boolean);
+if(!text.includes('Livesändningar')&&!text.includes('Nyhetssändningar'))throw Error('SVT saknar igenkännbart dagsprogram');
+const lines=(text.includes('Livesändningar')?text.slice(text.indexOf('Livesändningar')+'Livesändningar'.length):'').split('\n').map(s=>s.trim()).filter(Boolean);
 let sport;const events=[];
 for(const line of lines){
  if(/^[A-Za-zÅÄÖåäö ]+:$/.test(line)){sport=line.slice(0,-1);continue;}
  const match=/^(\d{1,2})\.(\d{2})\s*[-–]\s*(\d{1,2})\.(\d{2}),\s*([^,]+),\s*(.+?)\.?$/.exec(line);if(!match)continue;
  if(!sport)throw Error('SVT sport saknas');
- if(['Bordtennis','Curling'].includes(sport))throw Error('Tävlingsspecifik komplettering krävs för '+sport);
+ if(sport==='Curling')throw Error('Tävlingsspecifik komplettering krävs för '+sport);
+ if(sport==='Bordtennis'&&(guide.date!=='2026-12-10'||!line.includes('Hongkong')))throw Error('Tävlingsspecifik komplettering krävs för '+sport);
  const time=match[1].padStart(2,'0')+':'+match[2],end=match[3].padStart(2,'0')+':'+match[4];
  const title=(sport==='Vintersport'?'':sport+' – ')+match[6];
  // Convert Stockholm wall time, including summer/winter offsets.
  let instant=Date.parse(guide.date+'T'+time+':00Z');
  for(let i=0;i<2;i++){const parts=Object.fromEntries(new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).formatToParts(new Date(instant)).filter(p=>p.type!=='literal').map(p=>[p.type,+p.value]));instant-=Date.UTC(parts.year,parts.month-1,parts.day,parts.hour,parts.minute,parts.second)-Date.parse(guide.date+'T'+time+':00Z');}
- events.push({date:guide.date,sport:['Fotboll','Ishockey','Handboll','Ridsport','Längdskidor'].includes(sport)?sport:'Övrigt',time,title,meta:'Sändning till '+end+' · Separat match-/tävlingsstart ej verifierad',channel:match[5].replaceAll('/',' / '),service:'SVT / SVT Play',url:source,sourceUrl:source,broadcastUrl:source,startTimeUTC:new Date(instant).toISOString(),facts:[{label:'SVT:s officiella sändningsprogram',url:source}]});
+ events.push({date:guide.date,sport:['Bordtennis','Fotboll','Ishockey','Handboll','Ridsport','Längdskidor'].includes(sport)?sport:'Övrigt',time,title,meta:'Sändning till '+end+' · Separat match-/tävlingsstart ej verifierad',channel:match[5].replaceAll('/',' / '),service:'SVT / SVT Play',url:source,sourceUrl:source,broadcastUrl:source,startTimeUTC:new Date(instant).toISOString(),facts:[{label:'SVT:s officiella sändningsprogram',url:source}]});
 }
+for(const e of events.filter(e=>e.sport==='Bordtennis')){const u='https://sbtf.se/landslag/truls-pa-plats-pa-wtt-finals-tungviktsmote-direkt/';const r=await fetch(u);if(!r.ok)throw Error('SBTF HTTP '+r.status);const t=(await r.text()).replace(/<[^>]+>/g,' ');if(!t.includes('12:30')||!t.includes('Lebrun'))throw Error('SBTF matchtid kan inte verifieras');Object.assign(e,{title:'Truls Möregårdh – Félix Lebrun',matchTime:'12:30',venue:'Kai Tak Arena, Hongkong',league:'WTT Finals Hong Kong',url:'bordtennis.html?date='+guide.date,meta:'Åttondelsfinal herrsingel · Planerad matchstart 12:30 · Kai Tak Arena',ttMatch:{home:'Truls Möregårdh',away:'Félix Lebrun',source:u,checkedAt:new Date().toISOString()}});e.facts.push({label:'SBTF: matchpar och planerad svensk matchstart',url:u},{label:'Arena: arrangörens evenemangssida',url:'https://kaitaksportspark.com.hk/events-tickets/wtt-finals-hong-kong-2026'});}
 if(!events.length&&lines.length)throw Error('SVT-sektionen kunde inte tolkas för '+guide.date);
 guide.svtCheck={date:guide.date,checkedAt:new Date().toISOString(),sourceUrl:source,confirmedBroadcasts:events.length,status:events.length?'verified':'verified-empty'};
 guide.events=guide.events.filter(e=>e.sourceUrl!==source);
