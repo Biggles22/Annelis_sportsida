@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T02:10:18.058206+00:00",
+  "checkedAt": "2026-12-10T02:09:08.053769+00:00",
   "nationalitySources": [
     "https://api.nhle.com/stats/rest/en/skater/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011",
     "https://api.nhle.com/stats/rest/en/goalie/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011"
@@ -14,8 +14,10 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [],
-      "rosterSize": 23,
+      "unverifiedNationality": [
+        "Anton Wahlberg"
+      ],
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/ANA/current"
     },
     "BOS": {
@@ -34,7 +36,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 24,
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/BOS/current"
     },
     "BUF": {
@@ -123,7 +125,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 26,
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/COL/current"
     },
     "DAL": {
@@ -210,7 +212,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 28,
+      "rosterSize": 27,
       "source": "https://api-web.nhle.com/v1/roster/EDM/current"
     },
     "FLA": {
@@ -291,7 +293,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 25,
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/MIN/current"
     },
     "MTL": {
@@ -322,8 +324,11 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [],
-      "rosterSize": 25,
+      "unverifiedNationality": [
+        "Ben Steeves",
+        "Ethan Edwards"
+      ],
+      "rosterSize": 28,
       "source": "https://api-web.nhle.com/v1/roster/NJD/current"
     },
     "NSH": {
@@ -384,8 +389,10 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [],
-      "rosterSize": 25,
+      "unverifiedNationality": [
+        "Quinn Finley"
+      ],
+      "rosterSize": 26,
       "source": "https://api-web.nhle.com/v1/roster/NYI/current"
     },
     "NYR": {
@@ -401,11 +408,15 @@
           "name": "Marcus Pettersson",
           "position": "D",
           "nationality": "SWE"
+        },
+        {
+          "id": 8476459,
+          "name": "Mika Zibanejad",
+          "position": "C",
+          "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [
-        "Carey Terrance"
-      ],
+      "unverifiedNationality": [],
       "rosterSize": 31,
       "source": "https://api-web.nhle.com/v1/roster/NYR/current"
     },
@@ -474,7 +485,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 26,
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/PIT/current"
     },
     "SEA": {
