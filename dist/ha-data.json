@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "checkedAt": "2026-12-10T02:04:16.882Z",
+  "date": "2026-12-11",
+  "checkedAt": "2026-12-11T02:04:26.293Z",
   "resultsThrough": "2026-12-09",
   "sourceUpdatedAt": null,
   "sources": {
@@ -245,6 +245,28 @@
       "channel": "TV4 Play",
       "service": "TV4 Play Sport Total",
       "broadcastUrl": "https://www.tv4play.se/program/b359860257e73b742ec6/visby-roma-mora-ik"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "15:00",
+      "home": "AIK",
+      "away": "SSK",
+      "venue": "Hovet, Johanneshov",
+      "broadcastTime": "14:30",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/078097fb532591db613d/hockeylordag-aik-sodertalje-sk"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "18:00",
+      "home": "LIF",
+      "away": "BIK",
+      "venue": "Tegera Arena",
+      "broadcastTime": "17:55",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/19a20323b6a27a6f8738/leksands-if-bik-karlskoga"
     }
   ],
   "results": [
