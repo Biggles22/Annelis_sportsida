@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-11",
-  "checkedAt": "2026-12-11T02:04:26.293Z",
-  "resultsThrough": "2026-12-09",
+  "date": "2026-12-12",
+  "checkedAt": "2026-12-12T02:06:14.181Z",
+  "resultsThrough": "2026-12-11",
   "sourceUpdatedAt": null,
   "sources": {
     "schedule": "https://stats.swehockey.se/ScheduleAndResults/Schedule/20962",
@@ -27,7 +27,7 @@
       "city": "Leksand",
       "arena": "Tegera Arena",
       "pos": 5,
-      "gp": 25,
+      "gp": 26,
       "points": 48,
       "cityCoordinates": [
         60.73,
@@ -39,7 +39,7 @@
       "city": "Örnsköldsvik",
       "arena": "Hägglunds Arena",
       "pos": 6,
-      "gp": 26,
+      "gp": 27,
       "points": 47,
       "cityCoordinates": [
         63.29,
@@ -50,7 +50,7 @@
       "name": "Södertälje SK",
       "city": "Södertälje",
       "arena": "Scaniarinken",
-      "pos": 1,
+      "pos": 2,
       "gp": 28,
       "points": 57,
       "cityCoordinates": [
@@ -62,9 +62,9 @@
       "name": "Kalmar HC",
       "city": "Kalmar",
       "arena": "Hatstore Arena",
-      "pos": 2,
-      "gp": 28,
-      "points": 56,
+      "pos": 1,
+      "gp": 29,
+      "points": 59,
       "cityCoordinates": [
         56.66,
         16.36
@@ -75,7 +75,7 @@
       "city": "Oskarshamn",
       "arena": "Be-Ge Hockey Center",
       "pos": 4,
-      "gp": 28,
+      "gp": 29,
       "points": 51,
       "cityCoordinates": [
         57.26,
@@ -87,8 +87,8 @@
       "city": "Mora",
       "arena": "Wibe Arena",
       "pos": 9,
-      "gp": 27,
-      "points": 36,
+      "gp": 28,
+      "points": 38,
       "cityCoordinates": [
         61,
         14.54
@@ -99,8 +99,8 @@
       "city": "Karlskoga",
       "arena": "Nobelhallen",
       "pos": 7,
-      "gp": 28,
-      "points": 43,
+      "gp": 29,
+      "points": 46,
       "cityCoordinates": [
         59.33,
         14.52
@@ -111,8 +111,8 @@
       "city": "Östersund",
       "arena": "Östersund Arena Hall A",
       "pos": 8,
-      "gp": 28,
-      "points": 39,
+      "gp": 29,
+      "points": 42,
       "cityCoordinates": [
         63.18,
         14.64
@@ -123,7 +123,7 @@
       "city": "Uppsala",
       "arena": "Gränby Ishallar A-hall",
       "pos": 10,
-      "gp": 28,
+      "gp": 29,
       "points": 36,
       "cityCoordinates": [
         59.86,
@@ -134,8 +134,8 @@
       "name": "Västerås IK",
       "city": "Västerås",
       "arena": "ABB Arena Nord",
-      "pos": 11,
-      "gp": 28,
+      "pos": 12,
+      "gp": 29,
       "points": 29,
       "cityCoordinates": [
         59.61,
@@ -147,8 +147,8 @@
       "city": "Vimmerby",
       "arena": "VBO Arena",
       "pos": 13,
-      "gp": 26,
-      "points": 26,
+      "gp": 27,
+      "points": 29,
       "cityCoordinates": [
         57.67,
         15.86
@@ -158,9 +158,9 @@
       "name": "Nybro Vikings IF",
       "city": "Nybro",
       "arena": "Liljas Arena",
-      "pos": 12,
-      "gp": 27,
-      "points": 27,
+      "pos": 11,
+      "gp": 28,
+      "points": 30,
       "cityCoordinates": [
         56.74,
         15.91
@@ -171,8 +171,8 @@
       "city": "Visby",
       "arena": "Visby Ishall",
       "pos": 14,
-      "gp": 28,
-      "points": 22,
+      "gp": 29,
+      "points": 23,
       "cityCoordinates": [
         57.64,
         18.3
@@ -180,72 +180,6 @@
     }
   },
   "fixtures": [
-    {
-      "date": "2026-12-11",
-      "time": "19:00",
-      "home": "BIK",
-      "away": "AIS",
-      "venue": "Nobelhallen",
-      "broadcastTime": "18:55",
-      "channel": "TV4 Play",
-      "service": "TV4 Play Sport Total",
-      "broadcastUrl": "https://www.tv4play.se/program/8f059007a18ce8c5eac2/bik-karlskoga-almtuna-is"
-    },
-    {
-      "date": "2026-12-11",
-      "time": "19:00",
-      "home": "IKO",
-      "away": "VIM",
-      "venue": "Be-Ge Hockey Center",
-      "broadcastTime": "18:55",
-      "channel": "TV4 Play",
-      "service": "TV4 Play Sport Total",
-      "broadcastUrl": "https://www.tv4play.se/program/5465bbbc1b7bba58cca3/ik-oskarshamn-vimmerby-hc"
-    },
-    {
-      "date": "2026-12-11",
-      "time": "19:00",
-      "home": "LIF",
-      "away": "OIK",
-      "venue": "Tegera Arena",
-      "broadcastTime": "18:55",
-      "channel": "TV4 Play",
-      "service": "TV4 Play Sport Total",
-      "broadcastUrl": "https://www.tv4play.se/program/9d97473e38381c3cea26/leksands-if-ostersunds-ik"
-    },
-    {
-      "date": "2026-12-11",
-      "time": "19:00",
-      "home": "MODO",
-      "away": "KAL",
-      "venue": "Hägglunds Arena",
-      "broadcastTime": "18:55",
-      "channel": "TV4 Play",
-      "service": "TV4 Play Sport Total",
-      "broadcastUrl": "https://www.tv4play.se/program/69536de59b149bec408f/modo-kalmar-hc"
-    },
-    {
-      "date": "2026-12-11",
-      "time": "19:00",
-      "home": "NYB",
-      "away": "VIK",
-      "venue": "Liljas Arena",
-      "broadcastTime": "18:55",
-      "channel": "TV4 Play",
-      "service": "TV4 Play Sport Total",
-      "broadcastUrl": "https://www.tv4play.se/program/a17bf1cfe7b77038e54c/nybro-vikings-if-vasteras-ik"
-    },
-    {
-      "date": "2026-12-11",
-      "time": "19:00",
-      "home": "VRH",
-      "away": "MORA",
-      "venue": "Visby Ishall",
-      "broadcastTime": "18:55",
-      "channel": "TV4 Play",
-      "service": "TV4 Play Sport Total",
-      "broadcastUrl": "https://www.tv4play.se/program/b359860257e73b742ec6/visby-roma-mora-ik"
-    },
     {
       "date": "2026-12-12",
       "time": "15:00",
@@ -2370,6 +2304,72 @@
       "as": 2,
       "venue": "Gränby Ishallar A-hall",
       "sourceUrl": "https://stats.swehockey.se/Game/Events/1110508"
+    },
+    {
+      "id": "1110511",
+      "date": "2026-12-11",
+      "time": "19:00",
+      "home": "LIF",
+      "away": "OIK",
+      "hs": 1,
+      "as": 3,
+      "venue": "Tegera Arena",
+      "sourceUrl": "https://stats.swehockey.se/Game/Events/1110511"
+    },
+    {
+      "id": "1110512",
+      "date": "2026-12-11",
+      "time": "19:00",
+      "home": "MODO",
+      "away": "KAL",
+      "hs": 1,
+      "as": 5,
+      "venue": "Hägglunds Arena",
+      "sourceUrl": "https://stats.swehockey.se/Game/Events/1110512"
+    },
+    {
+      "id": "1110513",
+      "date": "2026-12-11",
+      "time": "19:00",
+      "home": "BIK",
+      "away": "AIS",
+      "hs": 4,
+      "as": 2,
+      "venue": "Nobelhallen",
+      "sourceUrl": "https://stats.swehockey.se/Game/Events/1110513"
+    },
+    {
+      "id": "1110514",
+      "date": "2026-12-11",
+      "time": "19:00",
+      "home": "IKO",
+      "away": "VIM",
+      "hs": 3,
+      "as": 4,
+      "venue": "Be-Ge Hockey Center",
+      "sourceUrl": "https://stats.swehockey.se/Game/Events/1110514"
+    },
+    {
+      "id": "1110515",
+      "date": "2026-12-11",
+      "time": "19:00",
+      "home": "NYB",
+      "away": "VIK",
+      "hs": 4,
+      "as": 1,
+      "venue": "Liljas Arena",
+      "sourceUrl": "https://stats.swehockey.se/Game/Events/1110515"
+    },
+    {
+      "id": "1110516",
+      "date": "2026-12-11",
+      "time": "19:00",
+      "home": "VRH",
+      "away": "MORA",
+      "hs": 1,
+      "as": 2,
+      "venue": "Visby Ishall",
+      "sourceUrl": "https://stats.swehockey.se/Game/Events/1110516"
     }
   ]
 }

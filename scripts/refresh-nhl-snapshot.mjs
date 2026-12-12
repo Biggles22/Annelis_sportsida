@@ -2,7 +2,9 @@ import { readFile, writeFile } from 'node:fs/promises';
 import vm from 'node:vm';
 
 const api = 'https://api-web.nhle.com/v1';
-const json=async url=>{const r=await fetch(url,{signal:AbortSignal.timeout(60000)});if(!r.ok)throw Error('NHL HTTP '+r.status+' '+url);const p=await r.json();return p;};
+let active=0;const queue=[];
+const json=async url=>{if(active>=1)await new Promise(resolve=>queue.push(resolve));active++;try{await new Promise(resolve=>setTimeout(resolve,400));for(let attempt=0;attempt<3;attempt++){const r=await fetch(url,{signal:AbortSignal.timeout(60000)});if(r.status===429&&attempt<2){await new Promise(resolve=>setTimeout(resolve,5000*(attempt+1)));continue;}if(!r.ok)throw Error('NHL HTTP '+r.status+' '+url);return r.json();}}finally{active--;queue.shift()?.();}};
+
 const snapshotUrl = new URL('../dist/nhl-data.json', import.meta.url);
 const current = JSON.parse(await readFile(snapshotUrl, 'utf8'));
 const guideContext = { globalThis: {} };
