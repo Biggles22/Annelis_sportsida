@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-12",
-  "checkedAt": "2026-12-12T02:06:14.181Z",
-  "resultsThrough": "2026-12-11",
+  "date": "2026-12-13",
+  "checkedAt": "2026-12-13T02:07:48.819Z",
+  "resultsThrough": "2026-12-12",
   "sourceUpdatedAt": null,
   "sources": {
     "schedule": "https://stats.swehockey.se/ScheduleAndResults/Schedule/20962",
@@ -14,9 +14,9 @@
       "name": "AIK",
       "city": "Stockholm",
       "arena": "Hovet, Johanneshov",
-      "pos": 3,
-      "gp": 27,
-      "points": 56,
+      "pos": 2,
+      "gp": 28,
+      "points": 59,
       "cityCoordinates": [
         59.33,
         18.07
@@ -26,9 +26,9 @@
       "name": "Leksands IF",
       "city": "Leksand",
       "arena": "Tegera Arena",
-      "pos": 5,
-      "gp": 26,
-      "points": 48,
+      "pos": 4,
+      "gp": 27,
+      "points": 51,
       "cityCoordinates": [
         60.73,
         15
@@ -50,8 +50,8 @@
       "name": "Södertälje SK",
       "city": "Södertälje",
       "arena": "Scaniarinken",
-      "pos": 2,
-      "gp": 28,
+      "pos": 3,
+      "gp": 29,
       "points": 57,
       "cityCoordinates": [
         59.2,
@@ -74,7 +74,7 @@
       "name": "IK Oskarshamn",
       "city": "Oskarshamn",
       "arena": "Be-Ge Hockey Center",
-      "pos": 4,
+      "pos": 5,
       "gp": 29,
       "points": 51,
       "cityCoordinates": [
@@ -99,7 +99,7 @@
       "city": "Karlskoga",
       "arena": "Nobelhallen",
       "pos": 7,
-      "gp": 29,
+      "gp": 30,
       "points": 46,
       "cityCoordinates": [
         59.33,
@@ -179,30 +179,7 @@
       ]
     }
   },
-  "fixtures": [
-    {
-      "date": "2026-12-12",
-      "time": "15:00",
-      "home": "AIK",
-      "away": "SSK",
-      "venue": "Hovet, Johanneshov",
-      "broadcastTime": "14:30",
-      "channel": "TV4 Play",
-      "service": "TV4 Play Sport Total",
-      "broadcastUrl": "https://www.tv4play.se/program/078097fb532591db613d/hockeylordag-aik-sodertalje-sk"
-    },
-    {
-      "date": "2026-12-12",
-      "time": "18:00",
-      "home": "LIF",
-      "away": "BIK",
-      "venue": "Tegera Arena",
-      "broadcastTime": "17:55",
-      "channel": "TV4 Play",
-      "service": "TV4 Play Sport Total",
-      "broadcastUrl": "https://www.tv4play.se/program/19a20323b6a27a6f8738/leksands-if-bik-karlskoga"
-    }
-  ],
+  "fixtures": [],
   "results": [
     {
       "id": "1110315",
@@ -2370,6 +2347,28 @@
       "as": 2,
       "venue": "Visby Ishall",
       "sourceUrl": "https://stats.swehockey.se/Game/Events/1110516"
+    },
+    {
+      "id": "1110517",
+      "date": "2026-12-12",
+      "time": "15:00",
+      "home": "AIK",
+      "away": "SSK",
+      "hs": 5,
+      "as": 0,
+      "venue": "Hovet, Johanneshov",
+      "sourceUrl": "https://stats.swehockey.se/Game/Events/1110517"
+    },
+    {
+      "id": "1110655",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "home": "LIF",
+      "away": "BIK",
+      "hs": 5,
+      "as": 2,
+      "venue": "Tegera Arena",
+      "sourceUrl": "https://stats.swehockey.se/Game/Events/1110655"
     }
   ]
 }
