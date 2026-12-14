@@ -1,7 +1,5 @@
 import fs from 'node:fs';import vm from 'node:vm';import assert from 'node:assert/strict';
-const guides={};for(const f of ['dist/guide-data.js','dist/guide-2026-12-14.js'])vm.runInNewContext(fs.readFileSync(f,'utf8'),guides);
-assert.deepEqual(Array.from(guides.sportGuide.events.filter(e=>e.sport==='Bordtennis'),e=>e.time),['06:15','13:00']);
-assert.equal(guides.sportGuidePreview.events.filter(e=>e.sport==='Bordtennis').length,0);
-for(const e of guides.sportGuide.events.filter(e=>e.sport==='Bordtennis')){e.result='4-2';e.winner='SPOILER';}
-for(const query of ['date=2026-12-13&pass=06:15','date=2026-12-13&pass=13:00','date=2026-12-14','date=2026-12-15']){const root={innerHTML:''};vm.runInNewContext(fs.readFileSync('dist/tabletennis.js','utf8'),{...guides,Intl,Date,URLSearchParams,location:{search:'?'+query},document:{querySelector:()=>root}});assert.ok(!/Slutresultat|4[–-]2|SPOILER|vinnare:|setställning:/i.test(root.innerHTML));if(query.includes('12-13')){for(const t of [query.slice(-5),'Kai Tak Arena','Källor och kontroll'])assert.ok(root.innerHTML.includes(t),t);if(query.includes('06:15'))for(const t of ['Truls Möregårdh – Shunsuke Togami','06.15–10.15','04.00–08.00'])assert.ok(root.innerHTML.includes(t),t);else assert.ok(root.innerHTML.includes('Finalernas matchpar'));}else assert.ok(root.innerHTML.includes('Ingen match är verifierad'));}
-console.log('PASS: revised Sunday broadcast start, explicit source conflict, semifinal pairs, unknown final pairs, future URLs and injected outcomes hidden.');
+const guides={};for(const f of ['dist/guide-data.js','dist/guide-2026-12-15.js'])vm.runInNewContext(fs.readFileSync(f,'utf8'),guides);
+for(const g of [guides.sportGuide,guides.sportGuidePreview]){assert.equal(g.events.filter(e=>e.sport==='Bordtennis').length,0);assert.equal(g.svtCheck.status,'verified-empty');}
+for(const query of ['date=2026-12-14','date=2026-12-15','date=2026-12-16']){const root={innerHTML:''};vm.runInNewContext(fs.readFileSync('dist/tabletennis.js','utf8'),{...guides,Intl,Date,URLSearchParams,location:{search:'?'+query},document:{querySelector:()=>root}});assert.ok(root.innerHTML.includes('Ingen match är verifierad'));assert.ok(!/Slutresultat|vinnare:|setställning:/i.test(root.innerHTML));}
+console.log('PASS: no invented table-tennis matches for either guide or future URL; SVT empty days verified.');

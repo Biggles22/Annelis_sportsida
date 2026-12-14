@@ -204,7 +204,7 @@ const viaplayEvents = viaplayProducts
       ...(facts.length ? { facts } : {})
     };
     if (format === 'NHL') {
-      const [homeName, awayName] = String(product.content?.title || '').split(' - ');
+      const [homeName, awayName] = String(product.content?.title || '').replace(/^Viaplay NHL-måndag:\s*/, '').split(' - ');
       const home = nhlCodes[homeName];
       const away = nhlCodes[awayName?.replace(/ \((?:ENG|SV|SE)\)$/, '')];
       if (home && away) {
