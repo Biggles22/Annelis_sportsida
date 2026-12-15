@@ -7,7 +7,7 @@ for(const f of fs.readdirSync('dist').filter(f=>f==='guide-data.js'||/^guide-\d{
  for(const e of g.events.filter(e=>e.league==='NHL')){
  const m=n.fixtures.find(m=>m.homeTeam.abbrev===e.home&&m.awayTeam.abbrev===e.away&&new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm'}).format(new Date(m.startTimeUTC))===g.date);
  if(!m?.venue)throw Error('Missing NHL venue '+e.url);
- const venue=m.venue;const old=e.venue;if(old&&old!==venue)e.meta=e.meta.replace(old,venue);e.venue=venue;
+ const venue=m.venue;const old=e.venue;if(old&&old!==venue)e.meta=e.meta.replace(old,venue);e.venue=venue;if(e.meta.startsWith('NHL · Grundserien · '))e.meta='NHL · Grundserien · '+venue;
  e.facts=(e.facts||[]).filter(f=>!f.label.startsWith('Arena och karta:'));e.facts.push({label:'Arena och karta: '+venue,url:'https://www.openstreetmap.org/search?query='+encodeURIComponent(venue)});
  }
  fs.writeFileSync('dist/'+f,'globalThis.'+(c.sportGuide?'sportGuide':'sportGuidePreview')+'='+JSON.stringify(g)+';\n');
