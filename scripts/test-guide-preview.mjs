@@ -59,3 +59,5 @@ for(const day of [current,next])for(const e of day.events.filter(e=>['NHL','SHL'
 }
 function readDataSnapshot(){const c={};vm.runInNewContext(load('shl-data.js'),c);return c.shlSnapshot;}
 console.log('PASS: both dates, fields, links, exact filter counts, chronological order, Stockholm midnight and NHL/SHL detail channels/start times; score-free fixtures.');
+
+for(const day of [current,next]) for(const e of day.events.filter(e=>e.league==='NHL')){const fixture=nhl.fixtures.find(m=>m.homeTeam.abbrev===e.home&&m.awayTeam.abbrev===e.away&&new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm'}).format(new Date(m.startTimeUTC))===day.date);assert.equal(e.venue,fixture.venue,'NHL guide venue must match official fixture');}

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-14",
-  "checkedAt": "2026-12-14T01:59:47.882Z",
+  "date": "2026-12-15",
+  "checkedAt": "2026-12-15T02:02:11.172Z",
   "resultsThrough": "2026-12-12",
   "sourceUpdatedAt": null,
   "sources": {
@@ -179,7 +179,85 @@
       ]
     }
   },
-  "fixtures": [],
+  "fixtures": [
+    {
+      "date": "2026-12-16",
+      "time": "19:00",
+      "home": "BIK",
+      "away": "IKO",
+      "venue": "Nobelhallen",
+      "broadcastTime": "18:55",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/ac6a97cc86b026bc6ee5/bik-karlskoga-ik-oskarshamn"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "19:00",
+      "home": "KAL",
+      "away": "MORA",
+      "venue": "Hatstore Arena",
+      "broadcastTime": "18:55",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/bb4be43b2ce7d8475da1/kalmar-hc-mora-ik"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "19:00",
+      "home": "MODO",
+      "away": "VIM",
+      "venue": "Hägglunds Arena",
+      "broadcastTime": "18:55",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/bf6d4631b4dbbfff5ef6/modo-vimmerby-hc"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "19:00",
+      "home": "NYB",
+      "away": "AIK",
+      "venue": "Liljas Arena",
+      "broadcastTime": "18:55",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/90de92445c706cc46b23/nybro-vikings-if-aik"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "19:00",
+      "home": "SSK",
+      "away": "VIK",
+      "venue": "Scaniarinken",
+      "broadcastTime": "18:55",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/c71f10d3bef79bb67386/sodertalje-sk-vasteras-ik"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "19:00",
+      "home": "VRH",
+      "away": "LIF",
+      "venue": "Visby Ishall",
+      "broadcastTime": "18:55",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/0fd8f2e37dfffb8f1e84/visby-roma-leksands-if"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "19:00",
+      "home": "OIK",
+      "away": "AIS",
+      "venue": "Östersund Arena Hall A",
+      "broadcastTime": "18:55",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/f287ca51e5d61d27a115/ostersunds-ik-almtuna-is"
+    }
+  ],
   "results": [
     {
       "id": "1110315",

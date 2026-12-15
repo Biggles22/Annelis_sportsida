@@ -31,6 +31,7 @@ try{
  }
  run('refresh-ha-official.mjs');
  run('refresh-nhl-snapshot.mjs',preview);
+ run('align-nhl-guide-venues.mjs');
  run('version-guide-assets.mjs');
  console.log(JSON.stringify({days:days.map(d=>({date:d.guide.date,events:d.guide.events.length}))}));
 }catch(error){

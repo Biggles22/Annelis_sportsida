@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T02:03:45.892677+00:00",
+  "checkedAt": "2026-12-15T02:05:18.755433+00:00",
   "nationalitySources": [
     "https://api.nhle.com/stats/rest/en/skater/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011",
     "https://api.nhle.com/stats/rest/en/goalie/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011"
@@ -455,7 +455,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 23,
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/OTT/current"
     },
     "PHI": {
@@ -493,7 +493,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 25,
+      "rosterSize": 26,
       "source": "https://api-web.nhle.com/v1/roster/PIT/current"
     },
     "SEA": {
@@ -581,7 +581,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 28,
+      "rosterSize": 27,
       "source": "https://api-web.nhle.com/v1/roster/TBL/current"
     },
     "TOR": {
@@ -600,7 +600,6 @@
         }
       ],
       "unverifiedNationality": [
-        "Ben Danford",
         "Noah Chadwick"
       ],
       "rosterSize": 30,
