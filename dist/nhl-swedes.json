@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T02:05:18.755433+00:00",
+  "checkedAt": "2026-12-16T02:03:58.035277+00:00",
   "nationalitySources": [
     "https://api.nhle.com/stats/rest/en/skater/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011",
     "https://api.nhle.com/stats/rest/en/goalie/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011"
@@ -84,12 +84,6 @@
     "CGY": {
       "players": [
         {
-          "id": 8479423,
-          "name": "Alex Nylander",
-          "position": "L",
-          "nationality": "SWE"
-        },
-        {
           "id": 8477971,
           "name": "Andreas Englund",
           "position": "D",
@@ -103,7 +97,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 26,
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/CGY/current"
     },
     "CHI": {
@@ -216,7 +210,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 27,
+      "rosterSize": 26,
       "source": "https://api-web.nhle.com/v1/roster/EDM/current"
     },
     "FLA": {
@@ -297,7 +291,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 24,
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/MIN/current"
     },
     "MTL": {
@@ -331,7 +325,7 @@
       "unverifiedNationality": [
         "Ethan Edwards"
       ],
-      "rosterSize": 27,
+      "rosterSize": 26,
       "source": "https://api-web.nhle.com/v1/roster/NJD/current"
     },
     "NSH": {
@@ -459,14 +453,7 @@
       "source": "https://api-web.nhle.com/v1/roster/OTT/current"
     },
     "PHI": {
-      "players": [
-        {
-          "id": 8481707,
-          "name": "Erik Portillo",
-          "position": "G",
-          "nationality": "SWE"
-        }
-      ],
+      "players": [],
       "unverifiedNationality": [],
       "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/PHI/current"
@@ -556,7 +543,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 25,
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/STL/current"
     },
     "TBL": {
@@ -599,10 +586,8 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [
-        "Noah Chadwick"
-      ],
-      "rosterSize": 30,
+      "unverifiedNationality": [],
+      "rosterSize": 26,
       "source": "https://api-web.nhle.com/v1/roster/TOR/current"
     },
     "UTA": {
@@ -683,7 +668,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 22,
+      "rosterSize": 23,
       "source": "https://api-web.nhle.com/v1/roster/VGK/current"
     },
     "WPG": {
