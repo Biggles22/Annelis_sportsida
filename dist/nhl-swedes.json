@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T02:03:58.035277+00:00",
+  "checkedAt": "2026-12-17T02:01:38.914687+00:00",
   "nationalitySources": [
     "https://api.nhle.com/stats/rest/en/skater/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011",
     "https://api.nhle.com/stats/rest/en/goalie/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011"
@@ -122,8 +122,10 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [],
-      "rosterSize": 24,
+      "unverifiedNationality": [
+        "Matthew DiMarsico"
+      ],
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/COL/current"
     },
     "DAL": {
@@ -322,10 +324,8 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [
-        "Ethan Edwards"
-      ],
-      "rosterSize": 26,
+      "unverifiedNationality": [],
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/NJD/current"
     },
     "NSH": {
@@ -518,12 +518,6 @@
     "STL": {
       "players": [
         {
-          "id": 8480157,
-          "name": "Calle Rosen",
-          "position": "D",
-          "nationality": "SWE"
-        },
-        {
           "id": 8481013,
           "name": "Jonatan Berggren",
           "position": "R",
@@ -543,7 +537,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 24,
+      "rosterSize": 23,
       "source": "https://api-web.nhle.com/v1/roster/STL/current"
     },
     "TBL": {
@@ -568,7 +562,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 27,
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/TBL/current"
     },
     "TOR": {
