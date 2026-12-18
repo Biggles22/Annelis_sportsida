@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-17T02:01:38.914687+00:00",
+  "checkedAt": "2026-12-18T02:07:32.390010+00:00",
   "nationalitySources": [
-    "https://api.nhle.com/stats/rest/en/skater/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011",
-    "https://api.nhle.com/stats/rest/en/goalie/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011"
+    "https://api.nhle.com/stats/rest/en/skater/bios?isAggregate=true&isGame=false&start=0&limit=100&sort=%5B%7B%22property%22%3A%22playerId%22%2C%22direction%22%3A%22ASC%22%7D%5D&cayenneExp=gameTypeId%3D2%20and%20seasonId%3C%3D20262027%20and%20seasonId%3E%3D20102011",
+    "https://api.nhle.com/stats/rest/en/goalie/bios?isAggregate=true&isGame=false&start=0&limit=100&sort=%5B%7B%22property%22%3A%22playerId%22%2C%22direction%22%3A%22ASC%22%7D%5D&cayenneExp=gameTypeId%3D2%20and%20seasonId%3C%3D20262027%20and%20seasonId%3E%3D20102011"
   ],
   "teams": {
     "ANA": {
@@ -21,7 +21,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 24,
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/ANA/current"
     },
     "BOS": {
@@ -122,10 +122,8 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [
-        "Matthew DiMarsico"
-      ],
-      "rosterSize": 25,
+      "unverifiedNationality": [],
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/COL/current"
     },
     "DAL": {
@@ -212,7 +210,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 26,
+      "rosterSize": 27,
       "source": "https://api-web.nhle.com/v1/roster/EDM/current"
     },
     "FLA": {
@@ -480,7 +478,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 26,
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/PIT/current"
     },
     "SEA": {
@@ -518,6 +516,12 @@
     "STL": {
       "players": [
         {
+          "id": 8480157,
+          "name": "Calle Rosen",
+          "position": "D",
+          "nationality": "SWE"
+        },
+        {
           "id": 8481013,
           "name": "Jonatan Berggren",
           "position": "R",
@@ -537,7 +541,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 23,
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/STL/current"
     },
     "TBL": {
@@ -562,7 +566,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 25,
+      "rosterSize": 26,
       "source": "https://api-web.nhle.com/v1/roster/TBL/current"
     },
     "TOR": {

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "checkedAt": "2026-12-17T01:59:17.982Z",
+  "date": "2026-12-18",
+  "checkedAt": "2026-12-18T02:03:06.382Z",
   "resultsThrough": "2026-12-16",
   "sourceUpdatedAt": null,
   "sources": {
@@ -256,6 +256,28 @@
       "channel": "TV4 Play",
       "service": "TV4 Play Sport Total",
       "broadcastUrl": "https://www.tv4play.se/program/70a05f8dcfe5109c5220/superfredag-mora-ik-sodertalje-sk"
+    },
+    {
+      "date": "2026-12-19",
+      "time": "18:00",
+      "home": "MODO",
+      "away": "NYB",
+      "venue": "Hägglunds Arena",
+      "broadcastTime": "17:55",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/1228f59b9e987632707f/modo-nybro-vikings-if"
+    },
+    {
+      "date": "2026-12-19",
+      "time": "18:00",
+      "home": "VIM",
+      "away": "LIF",
+      "venue": "VBO Arena",
+      "broadcastTime": "17:55",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/27be61ca914dd76b67b1/vimmerby-hc-leksands-if"
     }
   ],
   "results": [

@@ -23,11 +23,24 @@ def get_json(url):
     return json.loads(raw)
 
 
+def bios_page_url(url, start):
+    source = urllib.parse.urlsplit(url)
+    params = dict(urllib.parse.parse_qsl(source.query))
+    # NHL requires the explicit report parameters in canonical order.
+    query = [('isAggregate', 'true'), ('isGame', 'false'),
+             ('start', str(start)), ('limit', '100'),
+             ('sort', '[{"property":"playerId","direction":"ASC"}]')]
+    if params.get('cayenneExp'):
+        query.append(('cayenneExp', params['cayenneExp']))
+    return urllib.parse.urlunsplit((source.scheme, source.netloc, source.path,
+               urllib.parse.urlencode(query, quote_via=urllib.parse.quote), ''))
+
+
 def get_bios(url, reader=get_json):
     """Read every page, rejecting changing totals, repeated pages and empty pages."""
     rows, seen, total = [], set(), None
     while total is None or len(rows) < total:
-        payload = reader(url.replace('limit=-1', 'limit=100') + '&sort=' + urllib.parse.quote('[{"property":"playerId","direction":"ASC"}]') + '&start=' + str(len(rows)))
+        payload = reader(bios_page_url(url, len(rows)))
         page, count = payload.get('data'), payload.get('total')
         if not isinstance(count, int) or count <= 0 or not isinstance(page, list) or not page:
             raise ValueError('Incomplete NHL nationality page')
@@ -91,7 +104,10 @@ def main():
         raise ValueError('Expected 32 current NHL teams')
     # Aggregate includes players without a regular-season appearance this year.
     # Missing nationality remains explicitly unknown; never substitute birthCountry.
-    nationality_sources = [STATS + '/' + role + '/bios?isAggregate=true&limit=-1&cayenneExp=seasonId%3E=20102011'
+    season_rows = get_json(STATS + '/season')['data']
+    current_season = max(row['id'] for row in season_rows)
+    expression = 'gameTypeId=2 and seasonId<=' + str(current_season) + ' and seasonId>=20102011'
+    nationality_sources = [STATS + '/' + role + '/bios?cayenneExp=' + urllib.parse.quote(expression)
                            for role in ['skater', 'goalie']]
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
         nationalities = bios_index(list(pool.map(get_bios, nationality_sources)))
@@ -112,7 +128,7 @@ def main():
         team['players'] = [p for p in team['players'] if profiles[p['id']].get('isActive')
                            and profiles[p['id']].get('currentTeamAbbrev') == code]
     snapshot = {'checkedAt': datetime.datetime.now(datetime.timezone.utc).isoformat(),
-                'nationalitySources': nationality_sources, 'teams': teams}
+                'nationalitySources': [bios_page_url(url, 0) for url in nationality_sources], 'teams': teams}
     output = ROOT / 'dist/nhl-swedes.json'
     temporary = output.with_suffix('.json.tmp')
     temporary.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + '\n')

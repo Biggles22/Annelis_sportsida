@@ -24,13 +24,14 @@ class Nationalities(unittest.TestCase):
         calls = []
         def reader(url):
             calls.append(url)
-            start = int(url.rsplit('start=', 1)[1])
+            start = int(dict(refresh.urllib.parse.parse_qsl(refresh.urllib.parse.urlsplit(url).query))['start'])
             return {'total': 3, 'data': [{'playerId': i, 'nationalityCode': 'SWE'}
                                         for i in range(start, min(start + 2, 3))]}
         result = refresh.get_bios('https://example.test/bios?limit=-1', reader)
         self.assertEqual(len(result['data']), 3)
         self.assertEqual(len(calls), 2)
         self.assertIn('start=2', calls[1])
+        self.assertIn('isAggregate=true&isGame=false&start=0&limit=100&sort=', calls[0])
         with self.assertRaises(ValueError):
             refresh.get_bios('https://example.test/bios?limit=-1',
                              lambda _: {'total': 2, 'data': [{'playerId': 1}]})
