@@ -51,7 +51,7 @@ const nhlCodes = {
   Winnipeg: 'WPG'
 };
 const haCodes = {
-  'AIK':'AIK','Almtuna IS':'AIS','MoDo':'MODO','MoDo Hockey':'MODO','IK Oskarshamn':'IKO',
+  'AIK':'AIK','Almtuna IS':'AIS','MoDo':'MODO','MoDo Hockey':'MODO','MODO Hockey':'MODO','IK Oskarshamn':'IKO',
   'Leksands IF':'LIF', 'Mora IK':'MORA', 'BIK Karlskoga': 'BIK', 'Östersunds IK': 'OIK', 'Västerås IK': 'VIK',
   'Södertälje SK': 'SSK', 'Kalmar HC': 'KAL', 'Vimmerby HC': 'VIM',
   'Visby Roma': 'VRH', 'Visby/Roma HK': 'VRH', 'Nybro Vikings IF': 'NYB'
@@ -251,7 +251,7 @@ const tv4Events = (tv4Response.data?.tableau || [])
     const startTimeUTC = verifiedStartTimeUTC(content.title, content.playableFrom.isoString);
     const event = {
       date: targetDate,
-      sport: content.genre === 'Friidrott' ? 'Övrigt' : content.genre,
+      sport: ['Friidrott','Trav & galopp'].includes(content.genre) ? 'Övrigt' : content.genre,
       time: localTime(startTimeUTC),
       title: dash(verifiedEventTitle(content.title)),
       meta: [content.league, content.round, content.arena, ...verifiedEventNotes(content.title)].filter(Boolean).map(dash).join(' · '),

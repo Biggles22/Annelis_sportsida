@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T02:07:32.390010+00:00",
+  "checkedAt": "2026-12-19T02:03:14.646528+00:00",
   "nationalitySources": [
     "https://api.nhle.com/stats/rest/en/skater/bios?isAggregate=true&isGame=false&start=0&limit=100&sort=%5B%7B%22property%22%3A%22playerId%22%2C%22direction%22%3A%22ASC%22%7D%5D&cayenneExp=gameTypeId%3D2%20and%20seasonId%3C%3D20262027%20and%20seasonId%3E%3D20102011",
     "https://api.nhle.com/stats/rest/en/goalie/bios?isAggregate=true&isGame=false&start=0&limit=100&sort=%5B%7B%22property%22%3A%22playerId%22%2C%22direction%22%3A%22ASC%22%7D%5D&cayenneExp=gameTypeId%3D2%20and%20seasonId%3C%3D20262027%20and%20seasonId%3E%3D20102011"
@@ -116,6 +116,12 @@
     "COL": {
       "players": [
         {
+          "id": 8482763,
+          "name": "Fabian Lysell",
+          "position": "R",
+          "nationality": "SWE"
+        },
+        {
           "id": 8476455,
           "name": "Gabriel Landeskog",
           "position": "L",
@@ -123,7 +129,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 24,
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/COL/current"
     },
     "DAL": {
@@ -259,8 +265,10 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [],
-      "rosterSize": 23,
+      "unverifiedNationality": [
+        "Carter George"
+      ],
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/LAK/current"
     },
     "MIN": {
@@ -291,7 +299,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 25,
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/MIN/current"
     },
     "MTL": {
@@ -491,7 +499,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 25,
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/SEA/current"
     },
     "SJS": {
@@ -541,7 +549,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 24,
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/STL/current"
     },
     "TBL": {

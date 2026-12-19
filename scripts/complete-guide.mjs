@@ -11,7 +11,7 @@ for(const [league,id] of [['SHL',20961],['HockeyAllsvenskan',20962]]){
  const games=parseHockeySchedule(await load(source));
  const ha=JSON.parse(fs.readFileSync('dist/ha-data.json','utf8'));
  const codes=league==='SHL'?aliases:Object.fromEntries(Object.entries(ha.teams).map(([c,t])=>[t.name,c]));
- if(league==='HockeyAllsvenskan'){codes['Visby Roma']='VRH';codes['MoDo']='MODO';}
+ if(league==='HockeyAllsvenskan'){codes['Visby Roma']='VRH';codes['MoDo']='MODO';codes['MODO Hockey']='MODO';}
  for(const e of g.events){const title=e.title.replace(/^(?:Hockeylördag|Superfredag|Studio): /,'');const [h,a]=title.split(' – ');if(!codes[h]||!codes[a])continue;
  const m=games.find(x=>x.date===g.date&&codes[x.home]===codes[h]&&codes[x.away]===codes[a]);if(!m)throw Error('Missing '+title);
  e.meta=`${league} · ${m.venue}`; e.facts=(e.facts||[]).filter(f=>!f.label.startsWith('Arena och karta:')); e.facts.push({label:`Arena och karta: ${m.venue}`,url:'https://www.openstreetmap.org/search?query='+encodeURIComponent(m.venue)});
