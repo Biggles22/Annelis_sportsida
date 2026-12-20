@@ -10,7 +10,7 @@ const nhl=JSON.parse(fs.readFileSync('dist/nhl-data.json','utf8'));
 const fixture=nhl.fixtures[0],a=fixture.homeTeam.abbrev,b=fixture.awayTeam.abbrev;
 const bad={...structuredClone(fixture),startTimeUTC:today+'T12:00:00Z',homeTeam:{abbrev:a,score:999},awayTeam:{abbrev:b,score:888}};
 for(const selected of [today,'2099-01-01']){
- const data=structuredClone(nhl);data.meetings[a+'-'+b]=[bad];data.results[a]=[bad];data.pregameStandings={};data.standings[a]={points:999,wins:999,leagueSequence:999};
+ const data=structuredClone(nhl);data.meetings[a+'-'+b]=[bad];data.results[a]=[bad];data.pregameStandings={};data.standings[a]={points:999,wins:999,leagueSequence:999};const yesterday=new Date(Date.parse(today+'T12:00Z')-86400000).toISOString().slice(0,10);for(const f of data.fixtures)f.gameDate=today;data.pregameStandings[today]={asOf:yesterday,standings:{[a]:{points:999,wins:999,leagueSequence:999}}};
  const root={innerHTML:'',before(){},after(){}},extra=[];
  const c={document:{head:{insertAdjacentHTML(){}},querySelector:()=>root,createElement(){const x={innerHTML:''};extra.push(x);return x;}},location:{pathname:'/nhl.html',search:'?a='+a+'&b='+b+'&date='+selected},fetch:async()=>({json:async()=>data}),URLSearchParams,Intl,Date,setTimeout,sportGuide:guide};c.globalThis=c;vm.createContext(c);
  vm.runInContext(fs.readFileSync('dist/nhl.js','utf8'),c);vm.runInContext(fs.readFileSync('dist/match-context.js','utf8'),c);await new Promise(r=>setTimeout(r,10));

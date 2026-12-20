@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-19",
-  "checkedAt": "2026-12-19T02:05:35.042Z",
-  "resultsThrough": "2026-12-18",
+  "date": "2026-12-20",
+  "checkedAt": "2026-12-20T01:59:31.296Z",
+  "resultsThrough": "2026-12-19",
   "sourceUpdatedAt": null,
   "sources": {
     "schedule": "https://stats.swehockey.se/ScheduleAndResults/Schedule/20962",
@@ -27,8 +27,8 @@
       "city": "Leksand",
       "arena": "Tegera Arena",
       "pos": 5,
-      "gp": 29,
-      "points": 54,
+      "gp": 30,
+      "points": 56,
       "cityCoordinates": [
         60.73,
         15
@@ -39,7 +39,7 @@
       "city": "Örnsköldsvik",
       "arena": "Hägglunds Arena",
       "pos": 6,
-      "gp": 29,
+      "gp": 30,
       "points": 53,
       "cityCoordinates": [
         63.29,
@@ -134,7 +134,7 @@
       "name": "Västerås IK",
       "city": "Västerås",
       "arena": "ABB Arena Nord",
-      "pos": 11,
+      "pos": 12,
       "gp": 31,
       "points": 35,
       "cityCoordinates": [
@@ -147,8 +147,8 @@
       "city": "Vimmerby",
       "arena": "VBO Arena",
       "pos": 13,
-      "gp": 29,
-      "points": 30,
+      "gp": 30,
+      "points": 31,
       "cityCoordinates": [
         57.67,
         15.86
@@ -158,9 +158,9 @@
       "name": "Nybro Vikings IF",
       "city": "Nybro",
       "arena": "Liljas Arena",
-      "pos": 12,
-      "gp": 30,
-      "points": 33,
+      "pos": 11,
+      "gp": 31,
+      "points": 36,
       "cityCoordinates": [
         56.74,
         15.91
@@ -179,30 +179,7 @@
       ]
     }
   },
-  "fixtures": [
-    {
-      "date": "2026-12-19",
-      "time": "18:00",
-      "home": "MODO",
-      "away": "NYB",
-      "venue": "Hägglunds Arena",
-      "broadcastTime": "17:55",
-      "channel": "TV4 Play",
-      "service": "TV4 Play Sport Total",
-      "broadcastUrl": "https://www.tv4play.se/program/1228f59b9e987632707f/modo-hockey-nybro-vikings-if"
-    },
-    {
-      "date": "2026-12-19",
-      "time": "18:00",
-      "home": "VIM",
-      "away": "LIF",
-      "venue": "VBO Arena",
-      "broadcastTime": "17:55",
-      "channel": "TV4 Play",
-      "service": "TV4 Play Sport Total",
-      "broadcastUrl": "https://www.tv4play.se/program/27be61ca914dd76b67b1/vimmerby-hc-leksands-if"
-    }
-  ],
+  "fixtures": [],
   "results": [
     {
       "id": "1110315",
@@ -2546,6 +2523,28 @@
       "as": 3,
       "venue": "Wibe Arena",
       "sourceUrl": "https://stats.swehockey.se/Game/Events/1110531"
+    },
+    {
+      "id": "1110504",
+      "date": "2026-12-19",
+      "time": "18:00",
+      "home": "MODO",
+      "away": "NYB",
+      "hs": 3,
+      "as": 5,
+      "venue": "Hägglunds Arena",
+      "sourceUrl": "https://stats.swehockey.se/Game/Events/1110504"
+    },
+    {
+      "id": "1110509",
+      "date": "2026-12-19",
+      "time": "18:00",
+      "home": "VIM",
+      "away": "LIF",
+      "hs": 2,
+      "as": 3,
+      "venue": "VBO Arena",
+      "sourceUrl": "https://stats.swehockey.se/Game/Events/1110509"
     }
   ]
 }

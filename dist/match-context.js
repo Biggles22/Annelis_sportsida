@@ -8,7 +8,7 @@
   const q=new URLSearchParams(location.search);
   const a=q.get('a')||(league==='SHL'?'SKE':'FLA'),b=q.get('b')||(league==='SHL'?'IFB':'WPG');
   const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm'}).format(new Date());
-  const broadcasts=guide.events.filter(x=>x.league===league&&x.home===a&&x.away===b&&(!q.has('date')||q.get('date')===x.date));
+  const broadcasts=guide.events.filter(x=>x.league===league&&x.home===a&&x.away===b&&(!x.gameId||String(x.gameId)===q.get('game'))&&(!q.has('date')||q.get('date')===x.date));
   const e=broadcasts[0];
   const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const link=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t)} ↗</a>`;
@@ -16,7 +16,7 @@
   const heading=document.createElement('section');heading.className='verification-note match-context';root.before(heading);
   const data=league==='SHL'?Promise.resolve(globalThis.shlSnapshot):fetch('nhl-data.json',{cache:'no-cache'}).then(r=>r.json());
   data.then(d=>{
-    const g=e?(league==='SHL'?{date:e.date,home:a,away:b,time:e.matchTime,venue:e.venue}:d.fixtures?.find(g=>g.homeTeam.abbrev===a&&g.awayTeam.abbrev===b&&new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm'}).format(new Date(g.startTimeUTC))===e.date)):null;
+    const g=e?(league==='SHL'?{date:e.date,home:a,away:b,time:e.matchTime,venue:e.venue}:d.fixtures?.find(g=>g.homeTeam.abbrev===a&&g.awayTeam.abbrev===b&&(!e.gameId||String(g.id)===String(e.gameId))&&new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm'}).format(new Date(g.startTimeUTC))===e.date)):null;
     const when=g?(league==='SHL'?g.time:new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(g.startTimeUTC))):null;
     const completed=false; // Matchday outcomes are never shown in match facts.
     heading.innerHTML=`<p class="eyebrow dark">${e?.date===today?'DAGENS MATCH':'DATERADE MATCH- OCH LAGFAKTA'}</p><h2>${e?esc(label(e.date)):'Ingen verifierad sändning för det valda datumet'}</h2>${e?`<p>${e.status?'Sändningsstart och kanal är ej verifierade.':e.timeKind==='match'?`Separat sändningsstart ej verifierad · ${esc(e.channel)} · ${esc(e.service)}`:`Sändningsstart <b>${esc(e.time)}</b> · ${esc(e.channel)} · ${esc(e.service)}`}</p>`:''}${g?`<p>Matchstart ${esc(when||'ej verifierad')} svensk tid · ${esc(g.venue||'Arena ej verifierad')} · ${g.venue?link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(g.venue),'Karta över matcharenan'):''}${completed?` · Slutresultat ${league==='SHL'?g.hs+'–'+g.as:g.homeTeam.score+'–'+g.awayTeam.score}`:''}</p>`:''}<p>${e?link(e.broadcastUrl||e.sourceUrl,'Officiell programkälla'):''} ${g&&league==='NHL'?link('https://www.nhl.com/gamecenter/'+g.id,'NHL:s matchfakta (kan visa resultat)'):league==='SHL'?link('https://stats.swehockey.se/ScheduleAndResults/Overview/20961','Officiellt matchprogram och resultat'):''}</p><p>Senast kontrollerat ${esc(new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm',day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit'}).format(new Date(d.updatedAt||d.checkedAt)))} svensk tid. Historiska resultat behåller källans matchdatum.</p>${guide.date<today?'<p>Dagens innehåll är inte verifierat. Underlaget avser '+esc(guide.date)+'.</p>':''}`;

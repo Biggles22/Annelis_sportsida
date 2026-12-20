@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T02:03:14.646528+00:00",
+  "checkedAt": "2026-12-20T02:00:56.484584+00:00",
   "nationalitySources": [
     "https://api.nhle.com/stats/rest/en/skater/bios?isAggregate=true&isGame=false&start=0&limit=100&sort=%5B%7B%22property%22%3A%22playerId%22%2C%22direction%22%3A%22ASC%22%7D%5D&cayenneExp=gameTypeId%3D2%20and%20seasonId%3C%3D20262027%20and%20seasonId%3E%3D20102011",
     "https://api.nhle.com/stats/rest/en/goalie/bios?isAggregate=true&isGame=false&start=0&limit=100&sort=%5B%7B%22property%22%3A%22playerId%22%2C%22direction%22%3A%22ASC%22%7D%5D&cayenneExp=gameTypeId%3D2%20and%20seasonId%3C%3D20262027%20and%20seasonId%3E%3D20102011"
@@ -110,17 +110,11 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 26,
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/CHI/current"
     },
     "COL": {
       "players": [
-        {
-          "id": 8482763,
-          "name": "Fabian Lysell",
-          "position": "R",
-          "nationality": "SWE"
-        },
         {
           "id": 8476455,
           "name": "Gabriel Landeskog",
@@ -129,7 +123,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 25,
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/COL/current"
     },
     "DAL": {
@@ -312,7 +306,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 25,
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/MTL/current"
     },
     "NJD": {
@@ -399,12 +393,6 @@
     "NYR": {
       "players": [
         {
-          "id": 8477320,
-          "name": "Anton Blidh",
-          "position": "L",
-          "nationality": "SWE"
-        },
-        {
           "id": 8477969,
           "name": "Marcus Pettersson",
           "position": "D",
@@ -418,7 +406,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 31,
+      "rosterSize": 29,
       "source": "https://api-web.nhle.com/v1/roster/NYR/current"
     },
     "OTT": {
@@ -486,7 +474,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 25,
+      "rosterSize": 27,
       "source": "https://api-web.nhle.com/v1/roster/PIT/current"
     },
     "SEA": {
@@ -574,7 +562,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 26,
+      "rosterSize": 27,
       "source": "https://api-web.nhle.com/v1/roster/TBL/current"
     },
     "TOR": {
@@ -593,7 +581,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 26,
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/TOR/current"
     },
     "UTA": {
@@ -720,7 +708,7 @@
       "unverifiedNationality": [
         "Ryan Chesley"
       ],
-      "rosterSize": 26,
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/WSH/current"
     }
   }

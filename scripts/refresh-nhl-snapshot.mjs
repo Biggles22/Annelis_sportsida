@@ -77,8 +77,8 @@ const meetings = Object.fromEntries(pairs.map(([a, b]) => [
     .map(compactGame)
 ]));
 
-const fixtures = pairs.map(([home, away, date]) => schedules[home]
-  .find(game => game.homeTeam?.abbrev === home && game.awayTeam?.abbrev === away &&
+const fixtureRows = pairs.flatMap(([home, away, date]) => schedules[home]
+  .filter(game => game.homeTeam?.abbrev === home && game.awayTeam?.abbrev === away &&
     new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Stockholm' }).format(new Date(game.startTimeUTC)) === date))
   .filter(Boolean)
   .map(game => ({
@@ -87,6 +87,8 @@ const fixtures = pairs.map(([home, away, date]) => schedules[home]
     awayTeam: { abbrev: game.awayTeam.abbrev, placeName: game.awayTeam.placeName?.default || game.awayTeam.abbrev },
     homeTeam: { abbrev: game.homeTeam.abbrev, placeName: game.homeTeam.placeName?.default || game.homeTeam.abbrev }
   }));
+
+const fixtures=[...new Map(fixtureRows.map(g=>[g.id,g])).values()];
 
 // Historical standings avoid revealing the outcome through changed points or record.
 const pregameStandings = {};
