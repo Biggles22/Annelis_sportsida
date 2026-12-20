@@ -7,6 +7,7 @@ const guide = await readFile(new URL('guide-data.js', directory));
 const appVersion = createHash('sha256').update(await readFile(new URL('app.js', directory))).digest('hex').slice(0, 16);
 const footballVersion = createHash('sha256').update(await readFile(new URL('allsvenskan.js', directory))).digest('hex').slice(0, 16);
 const contextVersion = createHash('sha256').update(await readFile(new URL('match-context.js', directory))).digest('hex').slice(0, 16);
+const nhlVersion = createHash('sha256').update(await readFile(new URL('nhl.js', directory))).digest('hex').slice(0,16);
 const ttVersion = createHash('sha256').update(await readFile(new URL('tabletennis.js', directory))).digest('hex').slice(0,16);
 const version = createHash('sha256').update(guide).digest('hex').slice(0, 16);
 for (const name of await readdir(directory)) {
@@ -19,5 +20,6 @@ for (const name of await readdir(directory)) {
     const hash=createHash('sha256').update(await readFile(new URL(match[1],directory))).digest('hex').slice(0,16);
     final=final.replace(match[0],`src="${match[1]}?v=${hash}"`);
   }
+  final=final.replace(/src="nhl\.js(?:\?[^"\s]*)?"/g, `src="nhl.js?v=${nhlVersion}"`);
   if (final !== source) await writeFile(file, final);
 }
