@@ -6,6 +6,7 @@ const guide=guideContext.globalThis.sportGuide,today=guide.date;
 assert.equal(today,process.argv[2]||new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm'}).format(new Date()));assert.ok(guide.events.length>0);
 for(const e of guide.events){for(const k of ['date','time','sport','title','channel','service','sourceUrl','broadcastUrl'])assert.ok(e[k],k);if(!e.url.startsWith('http'))assert.ok(fs.existsSync('dist/'+e.url.split('?')[0]));}
 
+const homeHtml=fs.readFileSync('dist/index.html','utf8');assert.ok(!/class="live">[^<]*LIVE/.test(homeHtml));assert.ok(!/<strong>\d+<\/strong><span>[–-]<\/span><strong>\d+<\/strong>/.test(homeHtml),'Decorative scores must not look like live results');
 const nhl=JSON.parse(fs.readFileSync('dist/nhl-data.json','utf8'));
 const fixture=nhl.fixtures[0],a=fixture.homeTeam.abbrev,b=fixture.awayTeam.abbrev;
 const bad={...structuredClone(fixture),startTimeUTC:today+'T12:00:00Z',homeTeam:{abbrev:a,score:999},awayTeam:{abbrev:b,score:888}};
