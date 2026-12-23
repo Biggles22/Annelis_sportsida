@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import {execFileSync} from 'node:child_process';
+import {hasSvtProgram} from './svt-program-section.mjs';
 import {enrichSvtNhl} from './svt-nhl-events.mjs';
 const c={};vm.runInNewContext(fs.readFileSync('dist/guide-data.js','utf8'),c);const guide=c.sportGuide;
 const source='https://www.svt.se/sport/artikel/sport-pa-tv-sa-sander-svt-sport';
@@ -10,7 +11,7 @@ const label=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm',weekday
 const sections=[...html.matchAll(/<h2[^>]*>([^<]+)<\/h2>([\s\S]*?)(?=<h2|$)/g)];
 const section=sections.find(m=>m[1].trim()===label)?.[2];if(!section)throw Error('SVT saknar datum '+label);
 const text=section.replace(/<br\s*\/?\s*>|<\/p>/g,'\n').replace(/<[^>]+>/g,'').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&');
-if(!text.includes('Livesändningar')&&!text.includes('Nyhetssändningar'))throw Error('SVT saknar igenkännbart dagsprogram');
+if(!hasSvtProgram(text))throw Error('SVT saknar igenkännbart dagsprogram');
 const lines=(text.includes('Livesändningar')?text.slice(text.indexOf('Livesändningar')+'Livesändningar'.length):'').split('\n').map(s=>s.trim()).filter(Boolean);
 let sport;const events=[];
 for(const line of lines){
