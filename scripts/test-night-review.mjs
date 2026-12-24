@@ -8,7 +8,7 @@ for(const e of guide.events){for(const k of ['date','time','sport','title','chan
 
 const homeHtml=fs.readFileSync('dist/index.html','utf8');assert.ok(!/class="live">[^<]*LIVE/.test(homeHtml));assert.ok(!/<strong>\d+<\/strong><span>[–-]<\/span><strong>\d+<\/strong>/.test(homeHtml),'Decorative scores must not look like live results');
 const nhl=JSON.parse(fs.readFileSync('dist/nhl-data.json','utf8'));
-const fixture=nhl.fixtures[0],a=fixture.homeTeam.abbrev,b=fixture.awayTeam.abbrev;
+const fixture=nhl.fixtures[0]||{id:1,startTimeUTC:today+'T12:00:00Z',homeTeam:{abbrev:'DET'},awayTeam:{abbrev:'TOR'}},a=fixture.homeTeam.abbrev,b=fixture.awayTeam.abbrev;
 const bad={...structuredClone(fixture),startTimeUTC:today+'T12:00:00Z',homeTeam:{abbrev:a,score:999},awayTeam:{abbrev:b,score:888}};
 for(const selected of [today,'2099-01-01']){
  const data=structuredClone(nhl);data.meetings[a+'-'+b]=[bad];data.results[a]=[bad];data.pregameStandings={};data.standings[a]={points:999,wins:999,leagueSequence:999};const yesterday=new Date(Date.parse(today+'T12:00Z')-86400000).toISOString().slice(0,10);for(const f of data.fixtures)f.gameDate=today;data.pregameStandings[today]={asOf:yesterday,standings:{[a]:{points:999,wins:999,leagueSequence:999}}};

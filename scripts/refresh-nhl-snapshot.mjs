@@ -64,18 +64,19 @@ for (const row of standingsResponse.standings || []) {
 
 const completed = game => ['OFF', 'FINAL'].includes(game.gameState);
 const newest = (a, b) => (b.gameDate + b.startTimeUTC).localeCompare(a.gameDate + a.startTimeUTC);
-const results = Object.fromEntries(teams.map(team => [
+const results = teams.length ? Object.fromEntries(teams.map(team => [
   team,
   schedules[team].filter(completed).sort(newest).slice(0, 3).map(compactGame)
-]));
-const meetings = Object.fromEntries(pairs.map(([a, b]) => [
+])) : (current.results || {});
+
+const meetings = pairs.length ? Object.fromEntries(pairs.map(([a, b]) => [
   `${a}-${b}`,
   schedules[a]
     .filter(game => completed(game) && [game.homeTeam?.abbrev, game.awayTeam?.abbrev].includes(b))
     .sort(newest)
     .slice(0, 5)
     .map(compactGame)
-]));
+])) : (current.meetings || {});
 
 const fixtureRows = pairs.flatMap(([home, away, date]) => schedules[home]
   .filter(game => game.homeTeam?.abbrev === home && game.awayTeam?.abbrev === away &&

@@ -1,0 +1,91 @@
+{
+  "checkedAt": "2026-12-24T02:03:57.925Z",
+  "dates": [
+    {
+      "date": "2026-12-24",
+      "events": 3,
+      "nhl": 0,
+      "disney": 0,
+      "sourceUrls": [
+        "https://viaplay.se/sport/golf/wtgl/new-york-golf-club-motor-city-golf-club/s26122284574594294",
+        "https://viaplay.se/sport/golf/wtgl/new-york-golf-club-motor-city-golf-club/s26122238635636159",
+        "https://viaplay.se/sport/ishockey/nhl/nhl-on-the-fly/s26121640673552138"
+      ],
+      "svt": {
+        "date": "2026-12-24",
+        "checkedAt": "2026-12-24T02:00:00.716Z",
+        "sourceUrl": "https://www.svt.se/sport/artikel/sport-pa-tv-sa-sander-svt-sport",
+        "confirmedBroadcasts": 0,
+        "status": "verified-empty"
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "events": 1,
+      "nhl": 0,
+      "disney": 0,
+      "sourceUrls": [
+        "https://viaplay.se/sport/fotboll/premier-league/premier-league-preview/s26121497067925087"
+      ],
+      "svt": {
+        "date": "2026-12-25",
+        "checkedAt": "2026-12-24T02:02:11.071Z",
+        "sourceUrl": "https://www.svt.se/sport/artikel/sport-pa-tv-sa-sander-svt-sport",
+        "confirmedBroadcasts": 0,
+        "status": "verified-empty"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "name": "SHL",
+      "status": "verified",
+      "results": 171,
+      "tables": 14,
+      "checkedAt": "2026-12-24T01:59:54.659Z",
+      "sourceUpdatedAt": null,
+      "resultsThrough": "2026-12-19",
+      "sources": [
+        "https://stats.swehockey.se/ScheduleAndResults/Schedule/20961",
+        "https://stats.swehockey.se/ScheduleAndResults/Standings/20961"
+      ]
+    },
+    {
+      "name": "Hockeyallsvenskan",
+      "status": "verified",
+      "results": 215,
+      "tables": 14,
+      "checkedAt": "2026-12-24T02:02:21.592Z",
+      "sourceUpdatedAt": null,
+      "resultsThrough": "2026-12-19",
+      "sources": [
+        "https://stats.swehockey.se/ScheduleAndResults/Schedule/20962",
+        "https://stats.swehockey.se/ScheduleAndResults/Standings/20962"
+      ]
+    },
+    {
+      "name": "NHL",
+      "status": "verified",
+      "results": 58,
+      "tables": 32,
+      "fixtures": 0,
+      "checkedAt": "2026-12-24T02:03:02.261Z",
+      "sourceUpdatedAt": null,
+      "resultsThrough": null,
+      "sources": [
+        "https://api-web.nhle.com/v1/standings/now",
+        "https://api-web.nhle.com/v1/schedule/2026-12-23",
+        "https://api-web.nhle.com/v1/schedule/2026-12-16"
+      ],
+      "note": "Äldre historik utanför källfönstret ej separat verifierad. Kontrolltid betyder inte nya resultat."
+    }
+  ],
+  "stale": [],
+  "deviations": [],
+  "unverified": [
+    "Kontrollprojektets Git-källa gav HTTP 500 efter tre försök; OPERATIONS.md och sparad rapport kunde inte läsas/uppdateras denna körning.",
+    "Ingen färsk lokal VS Code-synkrapport.",
+    "Allsvenskans strukturerade lokala tabell saknas. Inga aktuella Allsvenskan-, bordtennis- eller curlingmatcher i guiderna. Tävlingsspecifik WTT/curling-ranking ej verifierad.",
+    "sourceUpdatedAt och NHL resultsThrough saknas; faktiska matchrader och tabeller jämförda separat."
+  ]
+}
