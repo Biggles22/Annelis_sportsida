@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T02:02:51.718111+00:00",
+  "checkedAt": "2026-12-25T02:07:27.196656+00:00",
   "nationalitySources": [
     "https://api.nhle.com/stats/rest/en/skater/bios?isAggregate=true&isGame=false&start=0&limit=100&sort=%5B%7B%22property%22%3A%22playerId%22%2C%22direction%22%3A%22ASC%22%7D%5D&cayenneExp=gameTypeId%3D2%20and%20seasonId%3C%3D20262027%20and%20seasonId%3E%3D20102011",
     "https://api.nhle.com/stats/rest/en/goalie/bios?isAggregate=true&isGame=false&start=0&limit=100&sort=%5B%7B%22property%22%3A%22playerId%22%2C%22direction%22%3A%22ASC%22%7D%5D&cayenneExp=gameTypeId%3D2%20and%20seasonId%3C%3D20262027%20and%20seasonId%3E%3D20102011"
