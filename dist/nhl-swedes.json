@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T02:09:45.401755+00:00",
+  "checkedAt": "2026-12-27T02:06:21.272893+00:00",
   "nationalitySources": [
     "https://api.nhle.com/stats/rest/en/skater/bios?isAggregate=true&isGame=false&start=0&limit=100&sort=%5B%7B%22property%22%3A%22playerId%22%2C%22direction%22%3A%22ASC%22%7D%5D&cayenneExp=gameTypeId%3D2%20and%20seasonId%3C%3D20262027%20and%20seasonId%3E%3D20102011",
     "https://api.nhle.com/stats/rest/en/goalie/bios?isAggregate=true&isGame=false&start=0&limit=100&sort=%5B%7B%22property%22%3A%22playerId%22%2C%22direction%22%3A%22ASC%22%7D%5D&cayenneExp=gameTypeId%3D2%20and%20seasonId%3C%3D20262027%20and%20seasonId%3E%3D20102011"
@@ -39,8 +39,10 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [],
-      "rosterSize": 26,
+      "unverifiedNationality": [
+        "Simon Zajicek"
+      ],
+      "rosterSize": 27,
       "source": "https://api-web.nhle.com/v1/roster/BOS/current"
     },
     "BUF": {
@@ -316,7 +318,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 23,
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/NJD/current"
     },
     "NSH": {
@@ -442,11 +444,17 @@
     "PHI": {
       "players": [],
       "unverifiedNationality": [],
-      "rosterSize": 25,
+      "rosterSize": 26,
       "source": "https://api-web.nhle.com/v1/roster/PHI/current"
     },
     "PIT": {
       "players": [
+        {
+          "id": 8481019,
+          "name": "David Gustafsson",
+          "position": "C",
+          "nationality": "SWE"
+        },
         {
           "id": 8481725,
           "name": "Elmer Soderblom",
@@ -469,7 +477,7 @@
       "unverifiedNationality": [
         "Chase Pietila"
       ],
-      "rosterSize": 27,
+      "rosterSize": 28,
       "source": "https://api-web.nhle.com/v1/roster/PIT/current"
     },
     "SEA": {
@@ -650,8 +658,10 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [],
-      "rosterSize": 23,
+      "unverifiedNationality": [
+        "Viliam Kmec"
+      ],
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/VGK/current"
     },
     "WPG": {
