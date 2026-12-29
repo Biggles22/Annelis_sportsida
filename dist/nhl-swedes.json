@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T02:02:02.260380+00:00",
+  "checkedAt": "2026-12-29T02:07:39.366986+00:00",
   "nationalitySources": [
     "https://api.nhle.com/stats/rest/en/skater/bios?isAggregate=true&isGame=false&start=0&limit=100&sort=%5B%7B%22property%22%3A%22playerId%22%2C%22direction%22%3A%22ASC%22%7D%5D&cayenneExp=gameTypeId%3D2%20and%20seasonId%3C%3D20262027%20and%20seasonId%3E%3D20102011",
     "https://api.nhle.com/stats/rest/en/goalie/bios?isAggregate=true&isGame=false&start=0&limit=100&sort=%5B%7B%22property%22%3A%22playerId%22%2C%22direction%22%3A%22ASC%22%7D%5D&cayenneExp=gameTypeId%3D2%20and%20seasonId%3C%3D20262027%20and%20seasonId%3E%3D20102011"
@@ -21,7 +21,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 25,
+      "rosterSize": 26,
       "source": "https://api-web.nhle.com/v1/roster/ANA/current"
     },
     "BOS": {
@@ -39,10 +39,8 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [
-        "Simon Zajicek"
-      ],
-      "rosterSize": 27,
+      "unverifiedNationality": [],
+      "rosterSize": 26,
       "source": "https://api-web.nhle.com/v1/roster/BOS/current"
     },
     "BUF": {
@@ -261,8 +259,10 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [],
-      "rosterSize": 24,
+      "unverifiedNationality": [
+        "Kirill Kirsanov"
+      ],
+      "rosterSize": 25,
       "source": "https://api-web.nhle.com/v1/roster/LAK/current"
     },
     "MIN": {
@@ -293,7 +293,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 23,
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/MIN/current"
     },
     "MTL": {
@@ -380,7 +380,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 28,
+      "rosterSize": 27,
       "source": "https://api-web.nhle.com/v1/roster/NYI/current"
     },
     "NYR": {
@@ -399,7 +399,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 29,
+      "rosterSize": 28,
       "source": "https://api-web.nhle.com/v1/roster/NYR/current"
     },
     "OTT": {
@@ -532,7 +532,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 24,
+      "rosterSize": 23,
       "source": "https://api-web.nhle.com/v1/roster/STL/current"
     },
     "TBL": {
@@ -632,7 +632,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 29,
+      "rosterSize": 30,
       "source": "https://api-web.nhle.com/v1/roster/VAN/current"
     },
     "VGK": {

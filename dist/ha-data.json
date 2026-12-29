@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "checkedAt": "2026-12-28T02:02:03.265Z",
+  "date": "2026-12-29",
+  "checkedAt": "2026-12-29T02:05:25.357Z",
   "resultsThrough": "2026-12-27",
   "sourceUpdatedAt": null,
   "sources": {
@@ -256,6 +256,17 @@
       "channel": "TV4 Play",
       "service": "TV4 Play Sport Total",
       "broadcastUrl": "https://www.tv4play.se/program/5587f2e345506ced9684/ostersunds-ik-mora-ik"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "19:00",
+      "home": "LIF",
+      "away": "KAL",
+      "venue": "Tegera Arena",
+      "broadcastTime": "18:55",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/77cbf6c25bc18629aab1/leksands-if-kalmar-hc"
     }
   ],
   "results": [
