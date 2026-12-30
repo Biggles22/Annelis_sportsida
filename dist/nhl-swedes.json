@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T02:07:39.366986+00:00",
+  "checkedAt": "2026-12-30T01:59:11.165907+00:00",
   "nationalitySources": [
     "https://api.nhle.com/stats/rest/en/skater/bios?isAggregate=true&isGame=false&start=0&limit=100&sort=%5B%7B%22property%22%3A%22playerId%22%2C%22direction%22%3A%22ASC%22%7D%5D&cayenneExp=gameTypeId%3D2%20and%20seasonId%3C%3D20262027%20and%20seasonId%3E%3D20102011",
     "https://api.nhle.com/stats/rest/en/goalie/bios?isAggregate=true&isGame=false&start=0&limit=100&sort=%5B%7B%22property%22%3A%22playerId%22%2C%22direction%22%3A%22ASC%22%7D%5D&cayenneExp=gameTypeId%3D2%20and%20seasonId%3C%3D20262027%20and%20seasonId%3E%3D20102011"
@@ -97,7 +97,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 25,
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/CGY/current"
     },
     "CHI": {
@@ -184,8 +184,10 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [],
-      "rosterSize": 25,
+      "unverifiedNationality": [
+        "Dylan James"
+      ],
+      "rosterSize": 26,
       "source": "https://api-web.nhle.com/v1/roster/DET/current"
     },
     "EDM": {
@@ -293,13 +295,20 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 24,
+      "rosterSize": 23,
       "source": "https://api-web.nhle.com/v1/roster/MIN/current"
     },
     "MTL": {
-      "players": [],
+      "players": [
+        {
+          "id": 8483686,
+          "name": "Adam Engstrom",
+          "position": "D",
+          "nationality": "SWE"
+        }
+      ],
       "unverifiedNationality": [],
-      "rosterSize": 24,
+      "rosterSize": 26,
       "source": "https://api-web.nhle.com/v1/roster/MTL/current"
     },
     "NJD": {
@@ -349,7 +358,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 23,
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/NSH/current"
     },
     "NYI": {
@@ -448,12 +457,6 @@
     "PIT": {
       "players": [
         {
-          "id": 8481019,
-          "name": "David Gustafsson",
-          "position": "C",
-          "nationality": "SWE"
-        },
-        {
           "id": 8481725,
           "name": "Elmer Soderblom",
           "position": "L",
@@ -472,10 +475,8 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [
-        "Chase Pietila"
-      ],
-      "rosterSize": 28,
+      "unverifiedNationality": [],
+      "rosterSize": 26,
       "source": "https://api-web.nhle.com/v1/roster/PIT/current"
     },
     "SEA": {
@@ -557,7 +558,7 @@
         }
       ],
       "unverifiedNationality": [],
-      "rosterSize": 25,
+      "rosterSize": 28,
       "source": "https://api-web.nhle.com/v1/roster/TBL/current"
     },
     "TOR": {
@@ -683,10 +684,8 @@
           "nationality": "SWE"
         }
       ],
-      "unverifiedNationality": [
-        "Domenic DiVincentiis"
-      ],
-      "rosterSize": 25,
+      "unverifiedNationality": [],
+      "rosterSize": 24,
       "source": "https://api-web.nhle.com/v1/roster/WPG/current"
     },
     "WSH": {
