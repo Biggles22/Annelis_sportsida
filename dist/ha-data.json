@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-30",
-  "checkedAt": "2026-12-30T01:57:42.211Z",
-  "resultsThrough": "2026-12-29",
+  "date": "2026-12-31",
+  "checkedAt": "2026-12-31T01:58:17.141Z",
+  "resultsThrough": "2026-12-30",
   "sourceUpdatedAt": null,
   "sources": {
     "schedule": "https://stats.swehockey.se/ScheduleAndResults/Schedule/20962",
@@ -14,7 +14,7 @@
       "name": "AIK",
       "city": "Stockholm",
       "arena": "Hovet, Johanneshov",
-      "pos": 4,
+      "pos": 5,
       "gp": 32,
       "points": 60,
       "cityCoordinates": [
@@ -26,9 +26,9 @@
       "name": "Leksands IF",
       "city": "Leksand",
       "arena": "Tegera Arena",
-      "pos": 5,
-      "gp": 32,
-      "points": 59,
+      "pos": 3,
+      "gp": 33,
+      "points": 62,
       "cityCoordinates": [
         60.73,
         15
@@ -50,7 +50,7 @@
       "name": "Södertälje SK",
       "city": "Södertälje",
       "arena": "Scaniarinken",
-      "pos": 3,
+      "pos": 4,
       "gp": 33,
       "points": 61,
       "cityCoordinates": [
@@ -63,7 +63,7 @@
       "city": "Kalmar",
       "arena": "Hatstore Arena",
       "pos": 2,
-      "gp": 33,
+      "gp": 34,
       "points": 62,
       "cityCoordinates": [
         56.66,
@@ -179,19 +179,7 @@
       ]
     }
   },
-  "fixtures": [
-    {
-      "date": "2026-12-30",
-      "time": "19:00",
-      "home": "LIF",
-      "away": "KAL",
-      "venue": "Tegera Arena",
-      "broadcastTime": "18:55",
-      "channel": "TV4 Play",
-      "service": "TV4 Play Sport Total",
-      "broadcastUrl": "https://www.tv4play.se/program/77cbf6c25bc18629aab1/leksands-if-kalmar-hc"
-    }
-  ],
+  "fixtures": [],
   "results": [
     {
       "id": "1110315",
@@ -2711,6 +2699,17 @@
       "as": 8,
       "venue": "Visby Ishall",
       "sourceUrl": "https://stats.swehockey.se/Game/Events/1110546"
+    },
+    {
+      "id": "1110583",
+      "date": "2026-12-30",
+      "time": "19:00",
+      "home": "LIF",
+      "away": "KAL",
+      "hs": 5,
+      "as": 3,
+      "venue": "Tegera Arena",
+      "sourceUrl": "https://stats.swehockey.se/Game/Events/1110583"
     }
   ]
 }

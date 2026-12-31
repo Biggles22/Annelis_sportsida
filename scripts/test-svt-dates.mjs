@@ -5,4 +5,7 @@ assert.ok(svtLiveLines(text,'2026-12-29','2026-12-30').some(x=>x.startsWith('02.
 assert.deepEqual(svtLiveLines(text,'2026-12-29','2026-12-28'),[]);
 assert.throws(()=>svtLiveLines(text.replace('onsdag','fredag'),'2026-12-29','2026-12-30'));
 assert.equal(svtLiveLines('Livesändningar\nIshockey:\n21.30-00.10, SVT2, JVM','2026-12-28','2026-12-28').length,2);
+const newYear='Livesändningar\nIshockey:\n02.15-05.15, SVT1/SVT Play, Junior-VM, USA-Sverige (h).\n(spelas natten mot fredag)';
+assert.deepEqual(svtLiveLines(newYear,'2026-12-31','2026-12-31'),[]);
+assert.ok(svtLiveLines(newYear,'2026-12-31','2027-01-01').some(x=>x.startsWith('02.15')));
 console.log('PASS: SVT explicit overnight weekday moves broadcast to correct Swedish date; unknown dates rejected.');
