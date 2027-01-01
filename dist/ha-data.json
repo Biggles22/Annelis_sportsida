@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "checkedAt": "2026-12-31T01:58:17.141Z",
+  "date": "2027-01-01",
+  "checkedAt": "2027-01-01T01:57:07.300Z",
   "resultsThrough": "2026-12-30",
   "sourceUpdatedAt": null,
   "sources": {
@@ -179,7 +179,19 @@
       ]
     }
   },
-  "fixtures": [],
+  "fixtures": [
+    {
+      "date": "2027-01-02",
+      "time": "18:00",
+      "home": "MORA",
+      "away": "AIK",
+      "venue": "Wibe Arena",
+      "broadcastTime": "17:55",
+      "channel": "TV4 Play",
+      "service": "TV4 Play Sport Total",
+      "broadcastUrl": "https://www.tv4play.se/program/836f2e380ed12bb871d3/mora-ik-aik"
+    }
+  ],
   "results": [
     {
       "id": "1110315",
